@@ -1,3 +1,8 @@
+From what I know, TPM 2.0 is only enforced on veteran servers, don't know about the rest.
+Didn't find Disk because I wasn't bothered enough to look for it, but they do log disk obviously as well.
+They only check your identifiers on game open, after that they don't. This is as far as I know.
+
+
 0x1C19D6 - CPU Logical Processor Count 
 0xBD7490 - RAM and Process Memory Statistics
 0xBD7590 - RAM Size and Virtual Memory Configuration
@@ -21,6 +26,3 @@
 0x8C3640 - Audio Input Device Index, Name, ID and Default Status
 0x8C3770 - Audio Output Device Index, Name, ID and Default Status
 0xBEC7B0 - Network Adapter Enumeration Failure Logging
-
-
-From what I know, TPM 2.0 is only enforced on veteran servers, don't know about the rest.
