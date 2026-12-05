@@ -1,0 +1,61 @@
+Feed this to your AI if you really want.
+
+
+name, family, operation_group, ordinal, rva, va, file_offset, ida_name, forwarder, reference_page
+
+
+EOS_AntiCheatClient_AddExternalIntegrityCatalog,EOS / AntiCheatClient,Configuration and metadata,27,0x691620,0x180691620,0x690a20,EOS_AntiCheatClient_AddExternalIntegrityCatalog,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyClientIntegrityViolated,EOS / AntiCheatClient,Notifications,28,0x691150,0x180691150,0x690550,EOS_AntiCheatClient_AddNotifyClientIntegrityViolated,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyMessageToPeer,EOS / AntiCheatClient,Notifications,29,0x690ee0,0x180690ee0,0x6902e0,EOS_AntiCheatClient_AddNotifyMessageToPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyMessageToServer,EOS / AntiCheatClient,Notifications,30,0x690e10,0x180690e10,0x690210,EOS_AntiCheatClient_AddNotifyMessageToServer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyPeerActionRequired,EOS / AntiCheatClient,Notifications,31,0x690fb0,0x180690fb0,0x6903b0,EOS_AntiCheatClient_AddNotifyPeerActionRequired,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged,EOS / AntiCheatClient,Notifications,32,0x691080,0x180691080,0x690480,EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_BeginSession,EOS / AntiCheatClient,Sessions and registration,33,0x691220,0x180691220,0x690620,EOS_AntiCheatClient_BeginSession,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_EndSession,EOS / AntiCheatClient,Sessions and registration,34,0x691290,0x180691290,0x690690,EOS_AntiCheatClient_EndSession,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetModuleBuildId,EOS / AntiCheatClient,Configuration and metadata,35,0x691450,0x180691450,0x690850,EOS_AntiCheatClient_GetModuleBuildId,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetPersistentSetting,EOS / AntiCheatClient,Configuration and metadata,36,0x691540,0x180691540,0x690940,EOS_AntiCheatClient_GetPersistentSetting,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetProtectMessageOutputLength,EOS / AntiCheatClient,Messages and protection,37,0x691700,0x180691700,0x690b00,EOS_AntiCheatClient_GetProtectMessageOutputLength,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetSystemConfig,EOS / AntiCheatClient,Configuration and metadata,38,0x691370,0x180691370,0x690770,EOS_AntiCheatClient_GetSystemConfig,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetSystemRequirementStatus,EOS / AntiCheatClient,Other API entries,39,0x6914c0,0x1806914c0,0x6908c0,EOS_AntiCheatClient_GetSystemRequirementStatus,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_PollStatus,EOS / AntiCheatClient,Other API entries,40,0x691300,0x180691300,0x690700,EOS_AntiCheatClient_PollStatus,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_ProtectMessage,EOS / AntiCheatClient,Messages and protection,41,0x691770,0x180691770,0x690b70,EOS_AntiCheatClient_ProtectMessage,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_ReceiveMessageFromPeer,EOS / AntiCheatClient,Messages and protection,42,0x691950,0x180691950,0x690d50,EOS_AntiCheatClient_ReceiveMessageFromPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_ReceiveMessageFromServer,EOS / AntiCheatClient,Messages and protection,43,0x691690,0x180691690,0x690a90,EOS_AntiCheatClient_ReceiveMessageFromServer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RegisterPeer,EOS / AntiCheatClient,Sessions and registration,44,0x691870,0x180691870,0x690c70,EOS_AntiCheatClient_RegisterPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated,EOS / AntiCheatClient,Notifications,45,0x6911c0,0x1806911c0,0x6905c0,EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyMessageToPeer,EOS / AntiCheatClient,Notifications,46,0x690f50,0x180690f50,0x690350,EOS_AntiCheatClient_RemoveNotifyMessageToPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyMessageToServer,EOS / AntiCheatClient,Notifications,47,0x690e80,0x180690e80,0x690280,EOS_AntiCheatClient_RemoveNotifyMessageToServer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyPeerActionRequired,EOS / AntiCheatClient,Notifications,48,0x691020,0x180691020,0x690420,EOS_AntiCheatClient_RemoveNotifyPeerActionRequired,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyPeerAuthStatusChanged,EOS / AntiCheatClient,Notifications,49,0x6910f0,0x1806910f0,0x6904f0,EOS_AntiCheatClient_RemoveNotifyPeerAuthStatusChanged,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_Reserved02,EOS / AntiCheatClient,Other API entries,50,0x6913e0,0x1806913e0,0x6907e0,EOS_AntiCheatClient_Reserved02,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_SetPersistentSetting,EOS / AntiCheatClient,Configuration and metadata,51,0x6915b0,0x1806915b0,0x6909b0,EOS_AntiCheatClient_SetPersistentSetting,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_UnprotectMessage,EOS / AntiCheatClient,Messages and protection,52,0x6917f0,0x1806917f0,0x690bf0,EOS_AntiCheatClient_UnprotectMessage,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_UnregisterPeer,EOS / AntiCheatClient,Sessions and registration,53,0x6918e0,0x1806918e0,0x690ce0,EOS_AntiCheatClient_UnregisterPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatServer_AddNotifyClientActionRequired,EOS / AntiCheatServer,Notifications,54,0x691a90,0x180691a90,0x690e90,EOS_AntiCheatServer_AddNotifyClientActionRequired,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_AddNotifyClientAuthStatusChanged,EOS / AntiCheatServer,Notifications,55,0x691b60,0x180691b60,0x690f60,EOS_AntiCheatServer_AddNotifyClientAuthStatusChanged,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_AddNotifyMessageToClient,EOS / AntiCheatServer,Notifications,56,0x6919c0,0x1806919c0,0x690dc0,EOS_AntiCheatServer_AddNotifyMessageToClient,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_BeginSession,EOS / AntiCheatServer,Sessions and registration,57,0x691c30,0x180691c30,0x691030,EOS_AntiCheatServer_BeginSession,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_EndSession,EOS / AntiCheatServer,Sessions and registration,58,0x691ca0,0x180691ca0,0x6910a0,EOS_AntiCheatServer_EndSession,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_GetProtectMessageOutputLength,EOS / AntiCheatServer,Messages and protection,59,0x691fb0,0x180691fb0,0x6913b0,EOS_AntiCheatServer_GetProtectMessageOutputLength,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogEvent,EOS / AntiCheatServer,Event logging,60,0x692180,0x180692180,0x691580,EOS_AntiCheatServer_LogEvent,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogGameRoundEnd,EOS / AntiCheatServer,Event logging,61,0x692260,0x180692260,0x691660,EOS_AntiCheatServer_LogGameRoundEnd,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogGameRoundStart,EOS / AntiCheatServer,Event logging,62,0x6921f0,0x1806921f0,0x6915f0,EOS_AntiCheatServer_LogGameRoundStart,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerDespawn,EOS / AntiCheatServer,Event logging,63,0x692340,0x180692340,0x691740,EOS_AntiCheatServer_LogPlayerDespawn,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerRevive,EOS / AntiCheatServer,Event logging,64,0x6923b0,0x1806923b0,0x6917b0,EOS_AntiCheatServer_LogPlayerRevive,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerSpawn,EOS / AntiCheatServer,Event logging,65,0x6922d0,0x1806922d0,0x6916d0,EOS_AntiCheatServer_LogPlayerSpawn,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerTakeDamage,EOS / AntiCheatServer,Event logging,66,0x692570,0x180692570,0x691970,EOS_AntiCheatServer_LogPlayerTakeDamage,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerTick,EOS / AntiCheatServer,Event logging,67,0x692420,0x180692420,0x691820,EOS_AntiCheatServer_LogPlayerTick,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerUseAbility,EOS / AntiCheatServer,Event logging,68,0x692500,0x180692500,0x691900,EOS_AntiCheatServer_LogPlayerUseAbility,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerUseWeapon,EOS / AntiCheatServer,Event logging,69,0x692490,0x180692490,0x691890,EOS_AntiCheatServer_LogPlayerUseWeapon,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_ProtectMessage,EOS / AntiCheatServer,Messages and protection,70,0x692020,0x180692020,0x691420,EOS_AntiCheatServer_ProtectMessage,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_ReceiveMessageFromClient,EOS / AntiCheatServer,Messages and protection,71,0x691df0,0x180691df0,0x6911f0,EOS_AntiCheatServer_ReceiveMessageFromClient,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RegisterClient,EOS / AntiCheatServer,Sessions and registration,72,0x691d10,0x180691d10,0x691110,EOS_AntiCheatServer_RegisterClient,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RegisterEvent,EOS / AntiCheatServer,Other API entries,73,0x692110,0x180692110,0x691510,EOS_AntiCheatServer_RegisterEvent,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RemoveNotifyClientActionRequired,EOS / AntiCheatServer,Notifications,74,0x691b00,0x180691b00,0x690f00,EOS_AntiCheatServer_RemoveNotifyClientActionRequired,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RemoveNotifyClientAuthStatusChanged,EOS / AntiCheatServer,Notifications,75,0x691bd0,0x180691bd0,0x690fd0,EOS_AntiCheatServer_RemoveNotifyClientAuthStatusChanged,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RemoveNotifyMessageToClient,EOS / AntiCheatServer,Notifications,76,0x691a30,0x180691a30,0x690e30,EOS_AntiCheatServer_RemoveNotifyMessageToClient,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_SetClientDetails,EOS / AntiCheatServer,Other API entries,77,0x691e60,0x180691e60,0x691260,EOS_AntiCheatServer_SetClientDetails,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_SetClientNetworkState,EOS / AntiCheatServer,Other API entries,78,0x691f40,0x180691f40,0x691340,EOS_AntiCheatServer_SetClientNetworkState,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_SetGameSessionId,EOS / AntiCheatServer,Other API entries,79,0x691ed0,0x180691ed0,0x6912d0,EOS_AntiCheatServer_SetGameSessionId,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_UnprotectMessage,EOS / AntiCheatServer,Messages and protection,80,0x692090,0x180692090,0x691490,EOS_AntiCheatServer_UnprotectMessage,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_UnregisterClient,EOS / AntiCheatServer,Sessions and registration,81,0x691d80,0x180691d80,0x691180,EOS_AntiCheatServer_UnregisterClient,,docs/functions/eos-anticheatserver/001.md
