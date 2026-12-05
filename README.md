@@ -3,6 +3,7 @@
 - `SendInput` is detected—avoid using it.
 - Patching `.text` isn't much better.
 - Xenos is detected—avoid using it for DLL injection.
+- dont expect to find any serversided detection vectors here nga
 
 ## Analysis Details
 
