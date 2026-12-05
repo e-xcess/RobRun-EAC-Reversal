@@ -1,4 +1,7 @@
-Sendinput is detected, please don't use it. patching .text isn't much better my good sirs.
+Sendinput is detected, please don't use it.
+
+patching .text isn't much better my good sirs.
+
 So is xenos, don't use it to inject your dlls please.
 
 
