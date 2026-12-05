@@ -12,4 +12,4 @@
 | Analysis date | 2026-12-03 |
 | File | `EOSSDK-Win64-Shipping.dll` |
 | Version | `1.20.0.3-60063259@Public` |
-| Preferred image base | `0x180000000` |
+| P. image base | `0x180000000` |
