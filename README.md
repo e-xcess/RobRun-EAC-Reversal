@@ -1,3 +1,7 @@
+Sendinput is detected, please don't use it. patching .text isn't much better my good sirs.
+
+
+
 Last update on the 3rd of December, 2026.
 
 Analysis Date: 2026-12-03
