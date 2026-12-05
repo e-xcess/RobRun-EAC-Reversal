@@ -1,0 +1,686 @@
+name,family,operation_group,ordinal,rva,va,file_offset,ida_name,forwarder,reference_page
+EOS_Achievements_AddNotifyAchievementsUnlocked,EOS / Achievements,Notifications,1,0x690d80,0x180690d80,0x690180,EOS_Achievements_AddNotifyAchievementsUnlocked,,docs/functions/eos-achievements/001.md
+EOS_Achievements_AddNotifyAchievementsUnlockedV2,EOS / Achievements,Notifications,2,0x690a60,0x180690a60,0x68fe60,EOS_Achievements_AddNotifyAchievementsUnlockedV2,,docs/functions/eos-achievements/001.md
+EOS_Achievements_CopyAchievementDefinitionByAchievementId,EOS / Achievements,Other API entries,3,0x690bc0,0x180690bc0,0x68ffc0,EOS_Achievements_CopyAchievementDefinitionByAchievementId,,docs/functions/eos-achievements/001.md
+EOS_Achievements_CopyAchievementDefinitionByIndex,EOS / Achievements,Other API entries,4,0x690b50,0x180690b50,0x68ff50,EOS_Achievements_CopyAchievementDefinitionByIndex,,docs/functions/eos-achievements/001.md
+EOS_Achievements_CopyAchievementDefinitionV2ByAchievementId,EOS / Achievements,Other API entries,5,0x690720,0x180690720,0x68fb20,EOS_Achievements_CopyAchievementDefinitionV2ByAchievementId,,docs/functions/eos-achievements/001.md
+EOS_Achievements_CopyAchievementDefinitionV2ByIndex,EOS / Achievements,Other API entries,6,0x6906b0,0x1806906b0,0x68fab0,EOS_Achievements_CopyAchievementDefinitionV2ByIndex,,docs/functions/eos-achievements/001.md
+EOS_Achievements_CopyPlayerAchievementByAchievementId,EOS / Achievements,Other API entries,7,0x690930,0x180690930,0x68fd30,EOS_Achievements_CopyPlayerAchievementByAchievementId,,docs/functions/eos-achievements/001.md
+EOS_Achievements_CopyPlayerAchievementByIndex,EOS / Achievements,Other API entries,8,0x6908c0,0x1806908c0,0x68fcc0,EOS_Achievements_CopyPlayerAchievementByIndex,,docs/functions/eos-achievements/001.md
+EOS_Achievements_CopyUnlockedAchievementByAchievementId,EOS / Achievements,Other API entries,9,0x690d10,0x180690d10,0x690110,EOS_Achievements_CopyUnlockedAchievementByAchievementId,,docs/functions/eos-achievements/001.md
+EOS_Achievements_CopyUnlockedAchievementByIndex,EOS / Achievements,Other API entries,10,0x690ca0,0x180690ca0,0x6900a0,EOS_Achievements_CopyUnlockedAchievementByIndex,,docs/functions/eos-achievements/001.md
+EOS_Achievements_DefinitionV2_Release,EOS / Achievements,Other API entries,11,0x3ab940,0x1803ab940,0x3aad40,EOS_Achievements_DefinitionV2_Release,,docs/functions/eos-achievements/001.md
+EOS_Achievements_Definition_Release,EOS / Achievements,Other API entries,12,0x3abb10,0x1803abb10,0x3aaf10,EOS_Achievements_Definition_Release,,docs/functions/eos-achievements/001.md
+EOS_Achievements_GetAchievementDefinitionCount,EOS / Achievements,Other API entries,13,0x690640,0x180690640,0x68fa40,EOS_Achievements_GetAchievementDefinitionCount,,docs/functions/eos-achievements/001.md
+EOS_Achievements_GetPlayerAchievementCount,EOS / Achievements,Other API entries,14,0x690850,0x180690850,0x68fc50,EOS_Achievements_GetPlayerAchievementCount,,docs/functions/eos-achievements/001.md
+EOS_Achievements_GetUnlockedAchievementCount,EOS / Achievements,Other API entries,15,0x690c30,0x180690c30,0x690030,EOS_Achievements_GetUnlockedAchievementCount,,docs/functions/eos-achievements/001.md
+EOS_Achievements_PlayerAchievement_Release,EOS / Achievements,Other API entries,16,0x3ab800,0x1803ab800,0x3aac00,EOS_Achievements_PlayerAchievement_Release,,docs/functions/eos-achievements/001.md
+EOS_Achievements_QueryDefinitions,EOS / Achievements,Other API entries,17,0x690580,0x180690580,0x68f980,EOS_Achievements_QueryDefinitions,,docs/functions/eos-achievements/001.md
+EOS_Achievements_QueryPlayerAchievements,EOS / Achievements,Other API entries,18,0x690790,0x180690790,0x68fb90,EOS_Achievements_QueryPlayerAchievements,,docs/functions/eos-achievements/001.md
+EOS_Achievements_RemoveNotifyAchievementsUnlocked,EOS / Achievements,Notifications,19,0x690af0,0x180690af0,0x68fef0,EOS_Achievements_RemoveNotifyAchievementsUnlocked,,docs/functions/eos-achievements/001.md
+EOS_Achievements_UnlockAchievements,EOS / Achievements,Other API entries,20,0x6909a0,0x1806909a0,0x68fda0,EOS_Achievements_UnlockAchievements,,docs/functions/eos-achievements/001.md
+EOS_Achievements_UnlockedAchievement_Release,EOS / Achievements,Other API entries,21,0x3abc90,0x1803abc90,0x3ab090,EOS_Achievements_UnlockedAchievement_Release,,docs/functions/eos-achievements/001.md
+EOS_ActiveSession_CopyInfo,EOS / ActiveSession,Other API entries,22,0x6a0720,0x1806a0720,0x69fb20,EOS_ActiveSession_CopyInfo,,docs/functions/eos-activesession/001.md
+EOS_ActiveSession_GetRegisteredPlayerByIndex,EOS / ActiveSession,Other API entries,23,0x6a0800,0x1806a0800,0x69fc00,EOS_ActiveSession_GetRegisteredPlayerByIndex,,docs/functions/eos-activesession/001.md
+EOS_ActiveSession_GetRegisteredPlayerCount,EOS / ActiveSession,Other API entries,24,0x6a0790,0x1806a0790,0x69fb90,EOS_ActiveSession_GetRegisteredPlayerCount,,docs/functions/eos-activesession/001.md
+EOS_ActiveSession_Info_Release,EOS / ActiveSession,Other API entries,25,0x978800,0x180978800,0x977c00,EOS_ActiveSession_Info_Release,,docs/functions/eos-activesession/001.md
+EOS_ActiveSession_Release,EOS / ActiveSession,Other API entries,26,0x73a330,0x18073a330,0x739730,EOS_SessionSearch_Release,,docs/functions/eos-sessionsearch/001.md
+EOS_AntiCheatClient_AddExternalIntegrityCatalog,EOS / AntiCheatClient,Configuration and metadata,27,0x691620,0x180691620,0x690a20,EOS_AntiCheatClient_AddExternalIntegrityCatalog,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyClientIntegrityViolated,EOS / AntiCheatClient,Notifications,28,0x691150,0x180691150,0x690550,EOS_AntiCheatClient_AddNotifyClientIntegrityViolated,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyMessageToPeer,EOS / AntiCheatClient,Notifications,29,0x690ee0,0x180690ee0,0x6902e0,EOS_AntiCheatClient_AddNotifyMessageToPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyMessageToServer,EOS / AntiCheatClient,Notifications,30,0x690e10,0x180690e10,0x690210,EOS_AntiCheatClient_AddNotifyMessageToServer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyPeerActionRequired,EOS / AntiCheatClient,Notifications,31,0x690fb0,0x180690fb0,0x6903b0,EOS_AntiCheatClient_AddNotifyPeerActionRequired,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged,EOS / AntiCheatClient,Notifications,32,0x691080,0x180691080,0x690480,EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_BeginSession,EOS / AntiCheatClient,Sessions and registration,33,0x691220,0x180691220,0x690620,EOS_AntiCheatClient_BeginSession,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_EndSession,EOS / AntiCheatClient,Sessions and registration,34,0x691290,0x180691290,0x690690,EOS_AntiCheatClient_EndSession,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetModuleBuildId,EOS / AntiCheatClient,Configuration and metadata,35,0x691450,0x180691450,0x690850,EOS_AntiCheatClient_GetModuleBuildId,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetPersistentSetting,EOS / AntiCheatClient,Configuration and metadata,36,0x691540,0x180691540,0x690940,EOS_AntiCheatClient_GetPersistentSetting,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetProtectMessageOutputLength,EOS / AntiCheatClient,Messages and protection,37,0x691700,0x180691700,0x690b00,EOS_AntiCheatClient_GetProtectMessageOutputLength,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetSystemConfig,EOS / AntiCheatClient,Configuration and metadata,38,0x691370,0x180691370,0x690770,EOS_AntiCheatClient_GetSystemConfig,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_GetSystemRequirementStatus,EOS / AntiCheatClient,Other API entries,39,0x6914c0,0x1806914c0,0x6908c0,EOS_AntiCheatClient_GetSystemRequirementStatus,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_PollStatus,EOS / AntiCheatClient,Other API entries,40,0x691300,0x180691300,0x690700,EOS_AntiCheatClient_PollStatus,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_ProtectMessage,EOS / AntiCheatClient,Messages and protection,41,0x691770,0x180691770,0x690b70,EOS_AntiCheatClient_ProtectMessage,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_ReceiveMessageFromPeer,EOS / AntiCheatClient,Messages and protection,42,0x691950,0x180691950,0x690d50,EOS_AntiCheatClient_ReceiveMessageFromPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_ReceiveMessageFromServer,EOS / AntiCheatClient,Messages and protection,43,0x691690,0x180691690,0x690a90,EOS_AntiCheatClient_ReceiveMessageFromServer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RegisterPeer,EOS / AntiCheatClient,Sessions and registration,44,0x691870,0x180691870,0x690c70,EOS_AntiCheatClient_RegisterPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated,EOS / AntiCheatClient,Notifications,45,0x6911c0,0x1806911c0,0x6905c0,EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyMessageToPeer,EOS / AntiCheatClient,Notifications,46,0x690f50,0x180690f50,0x690350,EOS_AntiCheatClient_RemoveNotifyMessageToPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyMessageToServer,EOS / AntiCheatClient,Notifications,47,0x690e80,0x180690e80,0x690280,EOS_AntiCheatClient_RemoveNotifyMessageToServer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyPeerActionRequired,EOS / AntiCheatClient,Notifications,48,0x691020,0x180691020,0x690420,EOS_AntiCheatClient_RemoveNotifyPeerActionRequired,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_RemoveNotifyPeerAuthStatusChanged,EOS / AntiCheatClient,Notifications,49,0x6910f0,0x1806910f0,0x6904f0,EOS_AntiCheatClient_RemoveNotifyPeerAuthStatusChanged,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_Reserved02,EOS / AntiCheatClient,Other API entries,50,0x6913e0,0x1806913e0,0x6907e0,EOS_AntiCheatClient_Reserved02,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_SetPersistentSetting,EOS / AntiCheatClient,Configuration and metadata,51,0x6915b0,0x1806915b0,0x6909b0,EOS_AntiCheatClient_SetPersistentSetting,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_UnprotectMessage,EOS / AntiCheatClient,Messages and protection,52,0x6917f0,0x1806917f0,0x690bf0,EOS_AntiCheatClient_UnprotectMessage,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatClient_UnregisterPeer,EOS / AntiCheatClient,Sessions and registration,53,0x6918e0,0x1806918e0,0x690ce0,EOS_AntiCheatClient_UnregisterPeer,,docs/functions/eos-anticheatclient/001.md
+EOS_AntiCheatServer_AddNotifyClientActionRequired,EOS / AntiCheatServer,Notifications,54,0x691a90,0x180691a90,0x690e90,EOS_AntiCheatServer_AddNotifyClientActionRequired,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_AddNotifyClientAuthStatusChanged,EOS / AntiCheatServer,Notifications,55,0x691b60,0x180691b60,0x690f60,EOS_AntiCheatServer_AddNotifyClientAuthStatusChanged,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_AddNotifyMessageToClient,EOS / AntiCheatServer,Notifications,56,0x6919c0,0x1806919c0,0x690dc0,EOS_AntiCheatServer_AddNotifyMessageToClient,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_BeginSession,EOS / AntiCheatServer,Sessions and registration,57,0x691c30,0x180691c30,0x691030,EOS_AntiCheatServer_BeginSession,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_EndSession,EOS / AntiCheatServer,Sessions and registration,58,0x691ca0,0x180691ca0,0x6910a0,EOS_AntiCheatServer_EndSession,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_GetProtectMessageOutputLength,EOS / AntiCheatServer,Messages and protection,59,0x691fb0,0x180691fb0,0x6913b0,EOS_AntiCheatServer_GetProtectMessageOutputLength,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogEvent,EOS / AntiCheatServer,Event logging,60,0x692180,0x180692180,0x691580,EOS_AntiCheatServer_LogEvent,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogGameRoundEnd,EOS / AntiCheatServer,Event logging,61,0x692260,0x180692260,0x691660,EOS_AntiCheatServer_LogGameRoundEnd,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogGameRoundStart,EOS / AntiCheatServer,Event logging,62,0x6921f0,0x1806921f0,0x6915f0,EOS_AntiCheatServer_LogGameRoundStart,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerDespawn,EOS / AntiCheatServer,Event logging,63,0x692340,0x180692340,0x691740,EOS_AntiCheatServer_LogPlayerDespawn,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerRevive,EOS / AntiCheatServer,Event logging,64,0x6923b0,0x1806923b0,0x6917b0,EOS_AntiCheatServer_LogPlayerRevive,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerSpawn,EOS / AntiCheatServer,Event logging,65,0x6922d0,0x1806922d0,0x6916d0,EOS_AntiCheatServer_LogPlayerSpawn,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerTakeDamage,EOS / AntiCheatServer,Event logging,66,0x692570,0x180692570,0x691970,EOS_AntiCheatServer_LogPlayerTakeDamage,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerTick,EOS / AntiCheatServer,Event logging,67,0x692420,0x180692420,0x691820,EOS_AntiCheatServer_LogPlayerTick,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerUseAbility,EOS / AntiCheatServer,Event logging,68,0x692500,0x180692500,0x691900,EOS_AntiCheatServer_LogPlayerUseAbility,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_LogPlayerUseWeapon,EOS / AntiCheatServer,Event logging,69,0x692490,0x180692490,0x691890,EOS_AntiCheatServer_LogPlayerUseWeapon,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_ProtectMessage,EOS / AntiCheatServer,Messages and protection,70,0x692020,0x180692020,0x691420,EOS_AntiCheatServer_ProtectMessage,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_ReceiveMessageFromClient,EOS / AntiCheatServer,Messages and protection,71,0x691df0,0x180691df0,0x6911f0,EOS_AntiCheatServer_ReceiveMessageFromClient,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RegisterClient,EOS / AntiCheatServer,Sessions and registration,72,0x691d10,0x180691d10,0x691110,EOS_AntiCheatServer_RegisterClient,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RegisterEvent,EOS / AntiCheatServer,Other API entries,73,0x692110,0x180692110,0x691510,EOS_AntiCheatServer_RegisterEvent,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RemoveNotifyClientActionRequired,EOS / AntiCheatServer,Notifications,74,0x691b00,0x180691b00,0x690f00,EOS_AntiCheatServer_RemoveNotifyClientActionRequired,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RemoveNotifyClientAuthStatusChanged,EOS / AntiCheatServer,Notifications,75,0x691bd0,0x180691bd0,0x690fd0,EOS_AntiCheatServer_RemoveNotifyClientAuthStatusChanged,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_RemoveNotifyMessageToClient,EOS / AntiCheatServer,Notifications,76,0x691a30,0x180691a30,0x690e30,EOS_AntiCheatServer_RemoveNotifyMessageToClient,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_SetClientDetails,EOS / AntiCheatServer,Other API entries,77,0x691e60,0x180691e60,0x691260,EOS_AntiCheatServer_SetClientDetails,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_SetClientNetworkState,EOS / AntiCheatServer,Other API entries,78,0x691f40,0x180691f40,0x691340,EOS_AntiCheatServer_SetClientNetworkState,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_SetGameSessionId,EOS / AntiCheatServer,Other API entries,79,0x691ed0,0x180691ed0,0x6912d0,EOS_AntiCheatServer_SetGameSessionId,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_UnprotectMessage,EOS / AntiCheatServer,Messages and protection,80,0x692090,0x180692090,0x691490,EOS_AntiCheatServer_UnprotectMessage,,docs/functions/eos-anticheatserver/001.md
+EOS_AntiCheatServer_UnregisterClient,EOS / AntiCheatServer,Sessions and registration,81,0x691d80,0x180691d80,0x691180,EOS_AntiCheatServer_UnregisterClient,,docs/functions/eos-anticheatserver/001.md
+EOS_Audio_CreateNewInputStream,EOS / Audio,Other API entries,82,0xd50dd0,0x180d50dd0,0xd501d0,EOS_Audio_CreateNewInputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_CreateNewOutputStream,EOS / Audio,Other API entries,83,0xd519e0,0x180d519e0,0xd50de0,EOS_Audio_CreateNewOutputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_DestroyInputStream,EOS / Audio,Other API entries,84,0xd516b0,0x180d516b0,0xd50ab0,EOS_Audio_DestroyInputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_DestroyOutputStream,EOS / Audio,Other API entries,85,0xd51a90,0x180d51a90,0xd50e90,EOS_Audio_DestroyOutputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_EnableCommunicationsModeOutputDevices,EOS / Audio,Other API entries,86,0xd50c60,0x180d50c60,0xd50060,EOS_Audio_EnableCommunicationsModeOutputDevices,,docs/functions/eos-audio/001.md
+EOS_Audio_GetInputDeviceInfo,EOS / Audio,Other API entries,87,0xd50bd0,0x180d50bd0,0xd4ffd0,EOS_Audio_GetInputDeviceInfo,,docs/functions/eos-audio/001.md
+EOS_Audio_GetInputStreamInfo,EOS / Audio,Other API entries,88,0xd51750,0x180d51750,0xd50b50,EOS_Audio_GetInputStreamInfo,,docs/functions/eos-audio/001.md
+EOS_Audio_GetOutputDeviceInfo,EOS / Audio,Other API entries,89,0xd50d40,0x180d50d40,0xd50140,EOS_Audio_GetOutputDeviceInfo,,docs/functions/eos-audio/001.md
+EOS_Audio_GetOutputStreamInfo,EOS / Audio,Other API entries,90,0xd51af0,0x180d51af0,0xd50ef0,EOS_Audio_GetOutputStreamInfo,,docs/functions/eos-audio/001.md
+EOS_Audio_IsInputStreamDeviceDisconnected,EOS / Audio,Other API entries,91,0xd51900,0x180d51900,0xd50d00,EOS_Audio_IsInputStreamDeviceDisconnected,,docs/functions/eos-audio/001.md
+EOS_Audio_IsInputStreamSilent,EOS / Audio,Other API entries,92,0xd518c0,0x180d518c0,0xd50cc0,EOS_Audio_IsInputStreamSilent,,docs/functions/eos-audio/001.md
+EOS_Audio_QueryInputDevices,EOS / Audio,Other API entries,93,0xd50aa0,0x180d50aa0,0xd4fea0,EOS_Audio_QueryInputDevices,,docs/functions/eos-audio/001.md
+EOS_Audio_QueryOutputDevices,EOS / Audio,Other API entries,94,0xd50cc0,0x180d50cc0,0xd500c0,EOS_Audio_QueryOutputDevices,,docs/functions/eos-audio/001.md
+EOS_Audio_RegisterUser,EOS / Audio,Other API entries,95,0xd50640,0x180d50640,0xd4fa40,EOS_Audio_RegisterUser,,docs/functions/eos-audio/001.md
+EOS_Audio_RemoveNotifyDevicesChanged,EOS / Audio,Notifications,96,0xd505e0,0x180d505e0,0xd4f9e0,EOS_Audio_RemoveNotifyDevicesChanged,,docs/functions/eos-audio/001.md
+EOS_Audio_SetFeatureEnabledForInputStream,EOS / Audio,Other API entries,97,0xd51940,0x180d51940,0xd50d40,EOS_Audio_SetFeatureEnabledForInputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_SetNotifyDevicesChanged,EOS / Audio,Other API entries,98,0xd50120,0x180d50120,0xd4f520,EOS_Audio_SetNotifyDevicesChanged,,docs/functions/eos-audio/001.md
+EOS_Audio_StartInputStream,EOS / Audio,Other API entries,99,0xd517f0,0x180d517f0,0xd50bf0,EOS_Audio_StartInputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_StartOutputStream,EOS / Audio,Other API entries,100,0xd51ba0,0x180d51ba0,0xd50fa0,EOS_Audio_StartOutputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_StopInputStream,EOS / Audio,Other API entries,101,0xd51860,0x180d51860,0xd50c60,EOS_Audio_StopInputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_StopOutputStream,EOS / Audio,Other API entries,102,0xd51c10,0x180d51c10,0xd51010,EOS_Audio_StopOutputStream,,docs/functions/eos-audio/001.md
+EOS_Audio_UnregisterUser,EOS / Audio,Other API entries,103,0xd50870,0x180d50870,0xd4fc70,EOS_Audio_UnregisterUser,,docs/functions/eos-audio/001.md
+EOS_Auth_AddNotifyLoginStatusChanged,EOS / Auth,Notifications,104,0x692fb0,0x180692fb0,0x6923b0,EOS_Auth_AddNotifyLoginStatusChanged,,docs/functions/eos-auth/001.md
+EOS_Auth_CancelLogin,EOS / Auth,Other API entries,105,0x6926c0,0x1806926c0,0x691ac0,EOS_Auth_CancelLogin,,docs/functions/eos-auth/001.md
+EOS_Auth_CopyIdToken,EOS / Auth,Other API entries,106,0x692c30,0x180692c30,0x692030,EOS_Auth_CopyIdToken,,docs/functions/eos-auth/001.md
+EOS_Auth_CopyUserAuthToken,EOS / Auth,Other API entries,107,0x692bc0,0x180692bc0,0x691fc0,EOS_Auth_CopyUserAuthToken,,docs/functions/eos-auth/001.md
+EOS_Auth_DeletePersistentAuth,EOS / Auth,Other API entries,108,0x692910,0x180692910,0x691d10,EOS_Auth_DeletePersistentAuth,,docs/functions/eos-auth/001.md
+EOS_Auth_GetLoggedInAccountByIndex,EOS / Auth,Other API entries,109,0x692af0,0x180692af0,0x691ef0,EOS_Auth_GetLoggedInAccountByIndex,,docs/functions/eos-auth/001.md
+EOS_Auth_GetLoggedInAccountsCount,EOS / Auth,Other API entries,110,0x692a90,0x180692a90,0x691e90,EOS_Auth_GetLoggedInAccountsCount,,docs/functions/eos-auth/001.md
+EOS_Auth_GetLoginStatus,EOS / Auth,Other API entries,111,0x692b50,0x180692b50,0x691f50,EOS_Auth_GetLoginStatus,,docs/functions/eos-auth/001.md
+EOS_Auth_GetMergedAccountByIndex,EOS / Auth,Other API entries,112,0x692f40,0x180692f40,0x692340,EOS_Auth_GetMergedAccountByIndex,,docs/functions/eos-auth/001.md
+EOS_Auth_GetMergedAccountsCount,EOS / Auth,Other API entries,113,0x692ed0,0x180692ed0,0x6922d0,EOS_Auth_GetMergedAccountsCount,,docs/functions/eos-auth/001.md
+EOS_Auth_GetSelectedAccountId,EOS / Auth,Other API entries,114,0x692e60,0x180692e60,0x692260,EOS_Auth_GetSelectedAccountId,,docs/functions/eos-auth/001.md
+EOS_Auth_IdToken_Release,EOS / Auth,Other API entries,115,0x44e6d0,0x18044e6d0,0x44dad0,EOS_Sanctions_PlayerSanction_Release,,docs/functions/eos-sanctions/001.md
+EOS_Auth_LinkAccount,EOS / Auth,Other API entries,116,0x692840,0x180692840,0x691c40,EOS_Auth_LinkAccount,,docs/functions/eos-auth/001.md
+EOS_Auth_Login,EOS / Auth,Event logging,117,0x6925e0,0x1806925e0,0x6919e0,EOS_Auth_Login,,docs/functions/eos-auth/001.md
+EOS_Auth_Logout,EOS / Auth,Event logging,118,0x692780,0x180692780,0x691b80,EOS_Auth_Logout,,docs/functions/eos-auth/001.md
+EOS_Auth_QueryIdToken,EOS / Auth,Other API entries,119,0x692ca0,0x180692ca0,0x6920a0,EOS_Auth_QueryIdToken,,docs/functions/eos-auth/001.md
+EOS_Auth_RemoveNotifyLoginStatusChanged,EOS / Auth,Notifications,120,0x693040,0x180693040,0x692440,EOS_Auth_RemoveNotifyLoginStatusChanged,,docs/functions/eos-auth/001.md
+EOS_Auth_Token_Release,EOS / Auth,Other API entries,121,0x44e5f0,0x18044e5f0,0x44d9f0,EOS_Auth_Token_Release,,docs/functions/eos-auth/001.md
+EOS_Auth_VerifyIdToken,EOS / Auth,Other API entries,122,0x692d60,0x180692d60,0x692160,EOS_Auth_VerifyIdToken,,docs/functions/eos-auth/001.md
+EOS_Auth_VerifyUserAuth,EOS / Auth,Other API entries,123,0x6929d0,0x1806929d0,0x691dd0,EOS_Auth_VerifyUserAuth,,docs/functions/eos-auth/001.md
+EOS_BeginScopeEvent,EOS / Core,Other API entries,124,0x5881a0,0x1805881a0,0x5875a0,EOS_BeginScopeEvent,,docs/functions/eos-core/001.md
+EOS_BroadcastAudio_CreateNewInputStream,EOS / BroadcastAudio,Other API entries,125,0xd51c70,0x180d51c70,0xd51070,EOS_BroadcastAudio_CreateNewInputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_CreateNewOutputStream,EOS / BroadcastAudio,Other API entries,126,0xd53350,0x180d53350,0xd52750,EOS_BroadcastAudio_CreateNewOutputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_DestroyInputStream,EOS / BroadcastAudio,Other API entries,127,0xd52d80,0x180d52d80,0xd52180,EOS_BroadcastAudio_DestroyInputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_DestroyOutputStream,EOS / BroadcastAudio,Other API entries,128,0xd53750,0x180d53750,0xd52b50,EOS_BroadcastAudio_DestroyOutputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_GetCurrentGainLevel,EOS / BroadcastAudio,Other API entries,129,0xd52f80,0x180d52f80,0xd52380,EOS_BroadcastAudio_GetCurrentGainLevel,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_GetCurrentMicAmplitude,EOS / BroadcastAudio,Other API entries,130,0xd52ee0,0x180d52ee0,0xd522e0,EOS_BroadcastAudio_GetCurrentMicAmplitude,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_GetInputStreamInfo,EOS / BroadcastAudio,Other API entries,131,0xd53020,0x180d53020,0xd52420,EOS_BroadcastAudio_GetInputStreamInfo,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_GetOutputStreamInfo,EOS / BroadcastAudio,Other API entries,132,0xd53900,0x180d53900,0xd52d00,EOS_BroadcastAudio_GetOutputStreamInfo,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_PushPacketToOutputStream,EOS / BroadcastAudio,Other API entries,133,0xd537b0,0x180d537b0,0xd52bb0,EOS_BroadcastAudio_PushPacketToOutputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_SetEncoderSettings,EOS / BroadcastAudio,Configuration and metadata,134,0xd52de0,0x180d52de0,0xd521e0,EOS_BroadcastAudio_SetEncoderSettings,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_SetMicProcessingSettings,EOS / BroadcastAudio,Configuration and metadata,135,0xd52e70,0x180d52e70,0xd52270,EOS_BroadcastAudio_SetMicProcessingSettings,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_StartInputStream,EOS / BroadcastAudio,Other API entries,136,0xd53170,0x180d53170,0xd52570,EOS_BroadcastAudio_StartInputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_StartOutputStream,EOS / BroadcastAudio,Other API entries,137,0xd539b0,0x180d539b0,0xd52db0,EOS_BroadcastAudio_StartOutputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_StopInputStream,EOS / BroadcastAudio,Other API entries,138,0xd532b0,0x180d532b0,0xd526b0,EOS_BroadcastAudio_StopInputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_BroadcastAudio_StopOutputStream,EOS / BroadcastAudio,Other API entries,139,0xd53c00,0x180d53c00,0xd53000,EOS_BroadcastAudio_StopOutputStream,,docs/functions/eos-broadcastaudio/001.md
+EOS_ByteArray_ToString,EOS / ByteArray,Other API entries,140,0x587f10,0x180587f10,0x587310,EOS_ByteArray_ToString,,docs/functions/eos-bytearray/001.md
+EOS_Connect_AddNotifyAuthExpiration,EOS / Connect,Notifications,141,0x693c60,0x180693c60,0x693060,EOS_Connect_AddNotifyAuthExpiration,,docs/functions/eos-connect/001.md
+EOS_Connect_AddNotifyLoginStatusChanged,EOS / Connect,Notifications,142,0x693d50,0x180693d50,0x693150,EOS_Connect_AddNotifyLoginStatusChanged,,docs/functions/eos-connect/001.md
+EOS_Connect_CopyIdToken,EOS / Connect,Other API entries,143,0x693e40,0x180693e40,0x693240,EOS_Connect_CopyIdToken,,docs/functions/eos-connect/001.md
+EOS_Connect_CopyProductUserExternalAccountByAccountId,EOS / Connect,Other API entries,144,0x693a50,0x180693a50,0x692e50,EOS_Connect_CopyProductUserExternalAccountByAccountId,,docs/functions/eos-connect/001.md
+EOS_Connect_CopyProductUserExternalAccountByAccountType,EOS / Connect,Other API entries,145,0x6939e0,0x1806939e0,0x692de0,EOS_Connect_CopyProductUserExternalAccountByAccountType,,docs/functions/eos-connect/001.md
+EOS_Connect_CopyProductUserExternalAccountByIndex,EOS / Connect,Other API entries,146,0x693970,0x180693970,0x692d70,EOS_Connect_CopyProductUserExternalAccountByIndex,,docs/functions/eos-connect/001.md
+EOS_Connect_CopyProductUserInfo,EOS / Connect,Other API entries,147,0x693ac0,0x180693ac0,0x692ec0,EOS_Connect_CopyProductUserInfo,,docs/functions/eos-connect/001.md
+EOS_Connect_CreateDeviceId,EOS / Connect,Other API entries,148,0x693460,0x180693460,0x692860,EOS_Connect_CreateDeviceId,,docs/functions/eos-connect/001.md
+EOS_Connect_CreateUser,EOS / Connect,Other API entries,149,0x693220,0x180693220,0x692620,EOS_Connect_CreateUser,,docs/functions/eos-connect/001.md
+EOS_Connect_DeleteDeviceId,EOS / Connect,Other API entries,150,0x693520,0x180693520,0x692920,EOS_Connect_DeleteDeviceId,,docs/functions/eos-connect/001.md
+EOS_Connect_ExternalAccountInfo_Release,EOS / Connect,Other API entries,151,0x49f650,0x18049f650,0x49ea50,EOS_Connect_ExternalAccountInfo_Release,,docs/functions/eos-connect/001.md
+EOS_Connect_GetExternalAccountMapping,EOS / Connect,Other API entries,152,0x693820,0x180693820,0x692c20,EOS_Connect_GetExternalAccountMapping,,docs/functions/eos-connect/001.md
+EOS_Connect_GetLoggedInUserByIndex,EOS / Connect,Other API entries,153,0x693b90,0x180693b90,0x692f90,EOS_Connect_GetLoggedInUserByIndex,,docs/functions/eos-connect/001.md
+EOS_Connect_GetLoggedInUsersCount,EOS / Connect,Other API entries,154,0x693b30,0x180693b30,0x692f30,EOS_Connect_GetLoggedInUsersCount,,docs/functions/eos-connect/001.md
+EOS_Connect_GetLoginStatus,EOS / Connect,Other API entries,155,0x693bf0,0x180693bf0,0x692ff0,EOS_Connect_GetLoginStatus,,docs/functions/eos-connect/001.md
+EOS_Connect_GetProductUserExternalAccountCount,EOS / Connect,Other API entries,156,0x693900,0x180693900,0x692d00,EOS_Connect_GetProductUserExternalAccountCount,,docs/functions/eos-connect/001.md
+EOS_Connect_GetProductUserIdMapping,EOS / Connect,Other API entries,157,0x693890,0x180693890,0x692c90,EOS_Connect_GetProductUserIdMapping,,docs/functions/eos-connect/001.md
+EOS_Connect_IdToken_Release,EOS / Connect,Other API entries,158,0x44e6d0,0x18044e6d0,0x44dad0,EOS_Sanctions_PlayerSanction_Release,,docs/functions/eos-sanctions/001.md
+EOS_Connect_LinkAccount,EOS / Connect,Other API entries,159,0x6932e0,0x1806932e0,0x6926e0,EOS_Connect_LinkAccount,,docs/functions/eos-connect/001.md
+EOS_Connect_Login,EOS / Connect,Event logging,160,0x6930a0,0x1806930a0,0x6924a0,EOS_Connect_Login,,docs/functions/eos-connect/001.md
+EOS_Connect_Logout,EOS / Connect,Event logging,161,0x693160,0x180693160,0x692560,EOS_Connect_Logout,,docs/functions/eos-connect/001.md
+EOS_Connect_QueryExternalAccountMappings,EOS / Connect,Other API entries,162,0x6936a0,0x1806936a0,0x692aa0,EOS_Connect_QueryExternalAccountMappings,,docs/functions/eos-connect/001.md
+EOS_Connect_QueryProductUserIdMappings,EOS / Connect,Other API entries,163,0x693760,0x180693760,0x692b60,EOS_Connect_QueryProductUserIdMappings,,docs/functions/eos-connect/001.md
+EOS_Connect_RemoveNotifyAuthExpiration,EOS / Connect,Notifications,164,0x693cf0,0x180693cf0,0x6930f0,EOS_Connect_RemoveNotifyAuthExpiration,,docs/functions/eos-connect/001.md
+EOS_Connect_RemoveNotifyLoginStatusChanged,EOS / Connect,Notifications,165,0x693de0,0x180693de0,0x6931e0,EOS_Connect_RemoveNotifyLoginStatusChanged,,docs/functions/eos-connect/001.md
+EOS_Connect_TransferDeviceIdAccount,EOS / Connect,Other API entries,166,0x6935e0,0x1806935e0,0x6929e0,EOS_Connect_TransferDeviceIdAccount,,docs/functions/eos-connect/001.md
+EOS_Connect_UnlinkAccount,EOS / Connect,Other API entries,167,0x6933a0,0x1806933a0,0x6927a0,EOS_Connect_UnlinkAccount,,docs/functions/eos-connect/001.md
+EOS_Connect_VerifyIdToken,EOS / Connect,Other API entries,168,0x693eb0,0x180693eb0,0x6932b0,EOS_Connect_VerifyIdToken,,docs/functions/eos-connect/001.md
+EOS_ContinuanceToken_ToString,EOS / ContinuanceToken,Other API entries,169,0x7b1380,0x1807b1380,0x7b0780,EOS_ContinuanceToken_ToString,,docs/functions/eos-continuancetoken/001.md
+EOS_CustomInvites_AcceptRequestToJoin,EOS / CustomInvites,Other API entries,170,0x6949a0,0x1806949a0,0x693da0,EOS_CustomInvites_AcceptRequestToJoin,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_AddNotifyCustomInviteAccepted,EOS / CustomInvites,Notifications,171,0x6941e0,0x1806941e0,0x6935e0,EOS_CustomInvites_AddNotifyCustomInviteAccepted,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_AddNotifyCustomInviteReceived,EOS / CustomInvites,Notifications,172,0x6940f0,0x1806940f0,0x6934f0,EOS_CustomInvites_AddNotifyCustomInviteReceived,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_AddNotifyCustomInviteRejected,EOS / CustomInvites,Notifications,173,0x6942d0,0x1806942d0,0x6936d0,EOS_CustomInvites_AddNotifyCustomInviteRejected,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_AddNotifyRequestToJoinAccepted,EOS / CustomInvites,Notifications,174,0x6947c0,0x1806947c0,0x693bc0,EOS_CustomInvites_AddNotifyRequestToJoinAccepted,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_AddNotifyRequestToJoinReceived,EOS / CustomInvites,Notifications,175,0x6945e0,0x1806945e0,0x6939e0,EOS_CustomInvites_AddNotifyRequestToJoinReceived,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_AddNotifyRequestToJoinRejected,EOS / CustomInvites,Notifications,176,0x6948b0,0x1806948b0,0x693cb0,EOS_CustomInvites_AddNotifyRequestToJoinRejected,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_AddNotifyRequestToJoinResponseReceived,EOS / CustomInvites,Notifications,177,0x6944f0,0x1806944f0,0x6938f0,EOS_CustomInvites_AddNotifyRequestToJoinResponseReceived,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_AddNotifySendCustomNativeInviteRequested,EOS / CustomInvites,Notifications,178,0x6946d0,0x1806946d0,0x693ad0,EOS_CustomInvites_AddNotifySendCustomNativeInviteRequested,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_DisableRequestToJoin,EOS / CustomInvites,Other API entries,179,0x694b20,0x180694b20,0x693f20,EOS_CustomInvites_DisableRequestToJoin,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_FinalizeInvite,EOS / CustomInvites,Other API entries,180,0x6943c0,0x1806943c0,0x6937c0,EOS_CustomInvites_FinalizeInvite,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RejectRequestToJoin,EOS / CustomInvites,Other API entries,181,0x694a60,0x180694a60,0x693e60,EOS_CustomInvites_RejectRequestToJoin,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RemoveNotifyCustomInviteAccepted,EOS / CustomInvites,Notifications,182,0x694270,0x180694270,0x693670,EOS_CustomInvites_RemoveNotifyCustomInviteAccepted,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RemoveNotifyCustomInviteReceived,EOS / CustomInvites,Notifications,183,0x694180,0x180694180,0x693580,EOS_CustomInvites_RemoveNotifyCustomInviteReceived,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RemoveNotifyCustomInviteRejected,EOS / CustomInvites,Notifications,184,0x694360,0x180694360,0x693760,EOS_CustomInvites_RemoveNotifyCustomInviteRejected,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RemoveNotifyRequestToJoinAccepted,EOS / CustomInvites,Notifications,185,0x694850,0x180694850,0x693c50,EOS_CustomInvites_RemoveNotifyRequestToJoinAccepted,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RemoveNotifyRequestToJoinReceived,EOS / CustomInvites,Notifications,186,0x694670,0x180694670,0x693a70,EOS_CustomInvites_RemoveNotifyRequestToJoinReceived,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RemoveNotifyRequestToJoinRejected,EOS / CustomInvites,Notifications,187,0x694940,0x180694940,0x693d40,EOS_CustomInvites_RemoveNotifyRequestToJoinRejected,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RemoveNotifyRequestToJoinResponseReceived,EOS / CustomInvites,Notifications,188,0x694580,0x180694580,0x693980,EOS_CustomInvites_RemoveNotifyRequestToJoinResponseReceived,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_RemoveNotifySendCustomNativeInviteRequested,EOS / CustomInvites,Notifications,189,0x694760,0x180694760,0x693b60,EOS_CustomInvites_RemoveNotifySendCustomNativeInviteRequested,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_SendCustomInvite,EOS / CustomInvites,Other API entries,190,0x694020,0x180694020,0x693420,EOS_CustomInvites_SendCustomInvite,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_SendRequestToJoin,EOS / CustomInvites,Other API entries,191,0x694430,0x180694430,0x693830,EOS_CustomInvites_SendRequestToJoin,,docs/functions/eos-custominvites/001.md
+EOS_CustomInvites_SetCustomInvite,EOS / CustomInvites,Other API entries,192,0x693fb0,0x180693fb0,0x6933b0,EOS_CustomInvites_SetCustomInvite,,docs/functions/eos-custominvites/001.md
+EOS_EApplicationStatus_ToString,EOS / EApplicationStatus,Other API entries,193,0x587ff0,0x180587ff0,0x5873f0,EOS_EApplicationStatus_ToString,,docs/functions/eos-eapplicationstatus/001.md
+EOS_ENetworkStatus_ToString,EOS / ENetworkStatus,Other API entries,194,0x588030,0x180588030,0x587430,EOS_ENetworkStatus_ToString,,docs/functions/eos-enetworkstatus/001.md
+EOS_EResult_IsOperationComplete,EOS / EResult,Other API entries,195,0x587ef0,0x180587ef0,0x5872f0,EOS_EResult_IsOperationComplete,,docs/functions/eos-eresult/001.md
+EOS_EResult_ToString,EOS / EResult,Other API entries,196,0x586fc0,0x180586fc0,0x5863c0,EOS_EResult_ToString,,docs/functions/eos-eresult/001.md
+EOS_Ecom_CatalogItem_Release,EOS / Ecom,Configuration and metadata,197,0x526cd0,0x180526cd0,0x5260d0,EOS_Ecom_CatalogItem_Release,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CatalogOffer_Release,EOS / Ecom,Configuration and metadata,198,0x526be0,0x180526be0,0x525fe0,EOS_Ecom_CatalogOffer_Release,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CatalogRelease_Release,EOS / Ecom,Configuration and metadata,199,0x526e40,0x180526e40,0x526240,EOS_Ecom_CatalogRelease_Release,,docs/functions/eos-ecom/001.md
+EOS_Ecom_Checkout,EOS / Ecom,Other API entries,200,0x695030,0x180695030,0x694430,EOS_Ecom_Checkout,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyEntitlementById,EOS / Ecom,Other API entries,201,0x695560,0x180695560,0x694960,EOS_Ecom_CopyEntitlementById,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyEntitlementByIndex,EOS / Ecom,Other API entries,202,0x695480,0x180695480,0x694880,EOS_Ecom_CopyEntitlementByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyEntitlementByNameAndIndex,EOS / Ecom,Other API entries,203,0x6954f0,0x1806954f0,0x6948f0,EOS_Ecom_CopyEntitlementByNameAndIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyItemById,EOS / Ecom,Other API entries,204,0x695800,0x180695800,0x694c00,EOS_Ecom_CopyItemById,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyItemImageInfoByIndex,EOS / Ecom,Other API entries,205,0x6959c0,0x1806959c0,0x694dc0,EOS_Ecom_CopyItemImageInfoByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyItemReleaseByIndex,EOS / Ecom,Other API entries,206,0x695aa0,0x180695aa0,0x694ea0,EOS_Ecom_CopyItemReleaseByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyLastRedeemEntitlementsResultByIndex,EOS / Ecom,Other API entries,207,0x695330,0x180695330,0x694730,EOS_Ecom_CopyLastRedeemEntitlementsResultByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyLastRedeemedEntitlementByIndex,EOS / Ecom,Other API entries,208,0x695250,0x180695250,0x694650,EOS_Ecom_CopyLastRedeemedEntitlementByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyOfferById,EOS / Ecom,Other API entries,209,0x6956b0,0x1806956b0,0x694ab0,EOS_Ecom_CopyOfferById,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyOfferByIndex,EOS / Ecom,Other API entries,210,0x695640,0x180695640,0x694a40,EOS_Ecom_CopyOfferByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyOfferImageInfoByIndex,EOS / Ecom,Other API entries,211,0x6958e0,0x1806958e0,0x694ce0,EOS_Ecom_CopyOfferImageInfoByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyOfferItemByIndex,EOS / Ecom,Other API entries,212,0x695790,0x180695790,0x694b90,EOS_Ecom_CopyOfferItemByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyTransactionById,EOS / Ecom,Other API entries,213,0x695bf0,0x180695bf0,0x694ff0,EOS_Ecom_CopyTransactionById,,docs/functions/eos-ecom/001.md
+EOS_Ecom_CopyTransactionByIndex,EOS / Ecom,Other API entries,214,0x695b80,0x180695b80,0x694f80,EOS_Ecom_CopyTransactionByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_Entitlement_Release,EOS / Ecom,Other API entries,215,0x526b50,0x180526b50,0x525f50,EOS_Ecom_Entitlement_Release,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetEntitlementsByNameCount,EOS / Ecom,Other API entries,216,0x695410,0x180695410,0x694810,EOS_Ecom_GetEntitlementsByNameCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetEntitlementsCount,EOS / Ecom,Other API entries,217,0x6953a0,0x1806953a0,0x6947a0,EOS_Ecom_GetEntitlementsCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetItemImageInfoCount,EOS / Ecom,Other API entries,218,0x695950,0x180695950,0x694d50,EOS_Ecom_GetItemImageInfoCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetItemReleaseCount,EOS / Ecom,Other API entries,219,0x695a30,0x180695a30,0x694e30,EOS_Ecom_GetItemReleaseCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetLastRedeemEntitlementsResultCount,EOS / Ecom,Other API entries,220,0x6952c0,0x1806952c0,0x6946c0,EOS_Ecom_GetLastRedeemEntitlementsResultCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetLastRedeemedEntitlementsCount,EOS / Ecom,Other API entries,221,0x6951e0,0x1806951e0,0x6945e0,EOS_Ecom_GetLastRedeemedEntitlementsCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetOfferCount,EOS / Ecom,Other API entries,222,0x6955d0,0x1806955d0,0x6949d0,EOS_Ecom_GetOfferCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetOfferImageInfoCount,EOS / Ecom,Other API entries,223,0x695870,0x180695870,0x694c70,EOS_Ecom_GetOfferImageInfoCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetOfferItemCount,EOS / Ecom,Other API entries,224,0x695720,0x180695720,0x694b20,EOS_Ecom_GetOfferItemCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_GetTransactionCount,EOS / Ecom,Other API entries,225,0x695b10,0x180695b10,0x694f10,EOS_Ecom_GetTransactionCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_KeyImageInfo_Release,EOS / Ecom,Other API entries,226,0x526de0,0x180526de0,0x5261e0,EOS_Ecom_KeyImageInfo_Release,,docs/functions/eos-ecom/001.md
+EOS_Ecom_QueryEntitlementToken,EOS / Ecom,Other API entries,227,0x694eb0,0x180694eb0,0x6942b0,EOS_Ecom_QueryEntitlementToken,,docs/functions/eos-ecom/001.md
+EOS_Ecom_QueryEntitlements,EOS / Ecom,Other API entries,228,0x694df0,0x180694df0,0x6941f0,EOS_Ecom_QueryEntitlements,,docs/functions/eos-ecom/001.md
+EOS_Ecom_QueryOffers,EOS / Ecom,Other API entries,229,0x694f70,0x180694f70,0x694370,EOS_Ecom_QueryOffers,,docs/functions/eos-ecom/001.md
+EOS_Ecom_QueryOwnership,EOS / Ecom,Other API entries,230,0x694b90,0x180694b90,0x693f90,EOS_Ecom_QueryOwnership,,docs/functions/eos-ecom/001.md
+EOS_Ecom_QueryOwnershipBySandboxIds,EOS / Ecom,Other API entries,231,0x694c60,0x180694c60,0x694060,EOS_Ecom_QueryOwnershipBySandboxIds,,docs/functions/eos-ecom/001.md
+EOS_Ecom_QueryOwnershipToken,EOS / Ecom,Other API entries,232,0x694d30,0x180694d30,0x694130,EOS_Ecom_QueryOwnershipToken,,docs/functions/eos-ecom/001.md
+EOS_Ecom_RedeemEntitlements,EOS / Ecom,Other API entries,233,0x695110,0x180695110,0x694510,EOS_Ecom_RedeemEntitlements,,docs/functions/eos-ecom/001.md
+EOS_Ecom_Transaction_CopyEntitlementByIndex,EOS / Ecom,Other API entries,234,0x695d40,0x180695d40,0x695140,EOS_Ecom_Transaction_CopyEntitlementByIndex,,docs/functions/eos-ecom/001.md
+EOS_Ecom_Transaction_GetEntitlementsCount,EOS / Ecom,Other API entries,235,0x695cd0,0x180695cd0,0x6950d0,EOS_Ecom_Transaction_GetEntitlementsCount,,docs/functions/eos-ecom/001.md
+EOS_Ecom_Transaction_GetTransactionId,EOS / Ecom,Other API entries,236,0x695c60,0x180695c60,0x695060,EOS_Ecom_Transaction_GetTransactionId,,docs/functions/eos-ecom/001.md
+EOS_Ecom_Transaction_Release,EOS / Ecom,Other API entries,237,0x52bd70,0x18052bd70,0x52b170,EOS_PresenceModification_Release,,docs/functions/eos-presencemodification/001.md
+EOS_EndScopeEvent,EOS / Core,Other API entries,238,0x5881d0,0x1805881d0,0x5875d0,EOS_EndScopeEvent,,docs/functions/eos-core/001.md
+EOS_EpicAccountId_FromString,EOS / EpicAccountId,Other API entries,239,0xb09150,0x180b09150,0xb08550,EOS_EpicAccountId_FromString,,docs/functions/eos-epicaccountid/001.md
+EOS_EpicAccountId_IsValid,EOS / EpicAccountId,Other API entries,240,0xb09020,0x180b09020,0xb08420,EOS_EpicAccountId_IsValid,,docs/functions/eos-epicaccountid/001.md
+EOS_EpicAccountId_ToString,EOS / EpicAccountId,Other API entries,241,0xb09040,0x180b09040,0xb08440,EOS_EpicAccountId_ToString,,docs/functions/eos-epicaccountid/001.md
+EOS_Friends_AcceptInvite,EOS / Friends,Other API entries,242,0x695f30,0x180695f30,0x695330,EOS_Friends_AcceptInvite,,docs/functions/eos-friends/001.md
+EOS_Friends_AddNotifyBlockedUsersUpdate,EOS / Friends,Notifications,243,0x6963d0,0x1806963d0,0x6957d0,EOS_Friends_AddNotifyBlockedUsersUpdate,,docs/functions/eos-friends/001.md
+EOS_Friends_AddNotifyFriendsUpdate,EOS / Friends,Notifications,244,0x696200,0x180696200,0x695600,EOS_Friends_AddNotifyFriendsUpdate,,docs/functions/eos-friends/001.md
+EOS_Friends_GetBlockedUserAtIndex,EOS / Friends,Other API entries,245,0x696360,0x180696360,0x695760,EOS_Friends_GetBlockedUserAtIndex,,docs/functions/eos-friends/001.md
+EOS_Friends_GetBlockedUsersCount,EOS / Friends,Other API entries,246,0x6962f0,0x1806962f0,0x6956f0,EOS_Friends_GetBlockedUsersCount,,docs/functions/eos-friends/001.md
+EOS_Friends_GetFriendAtIndex,EOS / Friends,Other API entries,247,0x696120,0x180696120,0x695520,EOS_Friends_GetFriendAtIndex,,docs/functions/eos-friends/001.md
+EOS_Friends_GetFriendsCount,EOS / Friends,Other API entries,248,0x6960b0,0x1806960b0,0x6954b0,EOS_Friends_GetFriendsCount,,docs/functions/eos-friends/001.md
+EOS_Friends_GetStatus,EOS / Friends,Other API entries,249,0x696190,0x180696190,0x695590,EOS_Friends_GetStatus,,docs/functions/eos-friends/001.md
+EOS_Friends_QueryFriends,EOS / Friends,Other API entries,250,0x695db0,0x180695db0,0x6951b0,EOS_Friends_QueryFriends,,docs/functions/eos-friends/001.md
+EOS_Friends_RejectInvite,EOS / Friends,Other API entries,251,0x695ff0,0x180695ff0,0x6953f0,EOS_Friends_RejectInvite,,docs/functions/eos-friends/001.md
+EOS_Friends_RemoveNotifyBlockedUsersUpdate,EOS / Friends,Notifications,252,0x696460,0x180696460,0x695860,EOS_Friends_RemoveNotifyBlockedUsersUpdate,,docs/functions/eos-friends/001.md
+EOS_Friends_RemoveNotifyFriendsUpdate,EOS / Friends,Notifications,253,0x696290,0x180696290,0x695690,EOS_Friends_RemoveNotifyFriendsUpdate,,docs/functions/eos-friends/001.md
+EOS_Friends_SendInvite,EOS / Friends,Other API entries,254,0x695e70,0x180695e70,0x695270,EOS_Friends_SendInvite,,docs/functions/eos-friends/001.md
+EOS_GetVersion,EOS / Core,Other API entries,255,0x587fe0,0x180587fe0,0x5873e0,EOS_GetVersion,,docs/functions/eos-core/001.md
+EOS_Initialize,EOS / Core,Other API entries,256,0x5839e0,0x1805839e0,0x582de0,EOS_Initialize,,docs/functions/eos-core/001.md
+EOS_IntegratedPlatformOptionsContainer_Add,EOS / IntegratedPlatformOptionsContainer,Other API entries,257,0x6964c0,0x1806964c0,0x6958c0,EOS_IntegratedPlatformOptionsContainer_Add,,docs/functions/eos-integratedplatformoptionscontainer/001.md
+EOS_IntegratedPlatformOptionsContainer_Release,EOS / IntegratedPlatformOptionsContainer,Other API entries,258,0x52bd70,0x18052bd70,0x52b170,EOS_PresenceModification_Release,,docs/functions/eos-presencemodification/001.md
+EOS_IntegratedPlatform_AddNotifyUserLoginStatusChanged,EOS / IntegratedPlatform,Notifications,259,0x6965a0,0x1806965a0,0x6959a0,EOS_IntegratedPlatform_AddNotifyUserLoginStatusChanged,,docs/functions/eos-integratedplatform/001.md
+EOS_IntegratedPlatform_ClearUserPreLogoutCallback,EOS / IntegratedPlatform,Other API entries,260,0x696700,0x180696700,0x695b00,EOS_IntegratedPlatform_ClearUserPreLogoutCallback,,docs/functions/eos-integratedplatform/001.md
+EOS_IntegratedPlatform_CreateIntegratedPlatformOptionsContainer,EOS / IntegratedPlatform,Other API entries,261,0x6c8440,0x1806c8440,0x6c7840,EOS_IntegratedPlatform_CreateIntegratedPlatformOptionsContainer,,docs/functions/eos-integratedplatform/001.md
+EOS_IntegratedPlatform_FinalizeDeferredUserLogout,EOS / IntegratedPlatform,Other API entries,262,0x696760,0x180696760,0x695b60,EOS_IntegratedPlatform_FinalizeDeferredUserLogout,,docs/functions/eos-integratedplatform/001.md
+EOS_IntegratedPlatform_RemoveNotifyUserLoginStatusChanged,EOS / IntegratedPlatform,Notifications,263,0x696630,0x180696630,0x695a30,EOS_IntegratedPlatform_RemoveNotifyUserLoginStatusChanged,,docs/functions/eos-integratedplatform/001.md
+EOS_IntegratedPlatform_SetUserLoginStatus,EOS / IntegratedPlatform,Other API entries,264,0x696530,0x180696530,0x695930,EOS_IntegratedPlatform_SetUserLoginStatus,,docs/functions/eos-integratedplatform/001.md
+EOS_IntegratedPlatform_SetUserPreLogoutCallback,EOS / IntegratedPlatform,Other API entries,265,0x696690,0x180696690,0x695a90,EOS_IntegratedPlatform_SetUserPreLogoutCallback,,docs/functions/eos-integratedplatform/001.md
+EOS_KWS_AddNotifyPermissionsUpdateReceived,EOS / KWS,Notifications,266,0x696d10,0x180696d10,0x696110,EOS_KWS_AddNotifyPermissionsUpdateReceived,,docs/functions/eos-kws/001.md
+EOS_KWS_CopyPermissionByIndex,EOS / KWS,Other API entries,267,0x696c30,0x180696c30,0x696030,EOS_KWS_CopyPermissionByIndex,,docs/functions/eos-kws/001.md
+EOS_KWS_CreateUser,EOS / KWS,Other API entries,268,0x696890,0x180696890,0x695c90,EOS_KWS_CreateUser,,docs/functions/eos-kws/001.md
+EOS_KWS_GetPermissionByKey,EOS / KWS,Other API entries,269,0x696ca0,0x180696ca0,0x6960a0,EOS_KWS_GetPermissionByKey,,docs/functions/eos-kws/001.md
+EOS_KWS_GetPermissionsCount,EOS / KWS,Other API entries,270,0x696bc0,0x180696bc0,0x695fc0,EOS_KWS_GetPermissionsCount,,docs/functions/eos-kws/001.md
+EOS_KWS_PermissionStatus_Release,EOS / KWS,Other API entries,271,0x6f2e70,0x1806f2e70,0x6f2270,EOS_KWS_PermissionStatus_Release,,docs/functions/eos-kws/001.md
+EOS_KWS_QueryAgeGate,EOS / KWS,Other API entries,272,0x6967d0,0x1806967d0,0x695bd0,EOS_KWS_QueryAgeGate,,docs/functions/eos-kws/001.md
+EOS_KWS_QueryPermissions,EOS / KWS,Other API entries,273,0x696960,0x180696960,0x695d60,EOS_KWS_QueryPermissions,,docs/functions/eos-kws/001.md
+EOS_KWS_RemoveNotifyPermissionsUpdateReceived,EOS / KWS,Notifications,274,0x696da0,0x180696da0,0x6961a0,EOS_KWS_RemoveNotifyPermissionsUpdateReceived,,docs/functions/eos-kws/001.md
+EOS_KWS_RequestPermissions,EOS / KWS,Other API entries,275,0x696b00,0x180696b00,0x695f00,EOS_KWS_RequestPermissions,,docs/functions/eos-kws/001.md
+EOS_KWS_UpdateParentEmail,EOS / KWS,Other API entries,276,0x696a40,0x180696a40,0x695e40,EOS_KWS_UpdateParentEmail,,docs/functions/eos-kws/001.md
+EOS_Leaderboards_CopyLeaderboardDefinitionByIndex,EOS / Leaderboards,Other API entries,277,0x696f30,0x180696f30,0x696330,EOS_Leaderboards_CopyLeaderboardDefinitionByIndex,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId,EOS / Leaderboards,Other API entries,278,0x696fa0,0x180696fa0,0x6963a0,EOS_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_CopyLeaderboardRecordByIndex,EOS / Leaderboards,Other API entries,279,0x697140,0x180697140,0x696540,EOS_Leaderboards_CopyLeaderboardRecordByIndex,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_CopyLeaderboardRecordByUserId,EOS / Leaderboards,Other API entries,280,0x6971b0,0x1806971b0,0x6965b0,EOS_Leaderboards_CopyLeaderboardRecordByUserId,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_CopyLeaderboardUserScoreByIndex,EOS / Leaderboards,Other API entries,281,0x697350,0x180697350,0x696750,EOS_Leaderboards_CopyLeaderboardUserScoreByIndex,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_CopyLeaderboardUserScoreByUserId,EOS / Leaderboards,Other API entries,282,0x6973c0,0x1806973c0,0x6967c0,EOS_Leaderboards_CopyLeaderboardUserScoreByUserId,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_Definition_Release,EOS / Leaderboards,Other API entries,283,0x6ff910,0x1806ff910,0x6fed10,EOS_Leaderboards_Definition_Release,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_GetLeaderboardDefinitionCount,EOS / Leaderboards,Other API entries,284,0x696ec0,0x180696ec0,0x6962c0,EOS_Leaderboards_GetLeaderboardDefinitionCount,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_GetLeaderboardRecordCount,EOS / Leaderboards,Other API entries,285,0x6970d0,0x1806970d0,0x6964d0,EOS_Leaderboards_GetLeaderboardRecordCount,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_GetLeaderboardUserScoreCount,EOS / Leaderboards,Other API entries,286,0x6972e0,0x1806972e0,0x6966e0,EOS_Leaderboards_GetLeaderboardUserScoreCount,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_LeaderboardDefinition_Release,EOS / Leaderboards,Other API entries,287,0x6ffa10,0x1806ffa10,0x6fee10,EOS_Leaderboards_LeaderboardDefinition_Release,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_LeaderboardRecord_Release,EOS / Leaderboards,Other API entries,288,0x6ff980,0x1806ff980,0x6fed80,EOS_Leaderboards_LeaderboardRecord_Release,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_LeaderboardUserScore_Release,EOS / Leaderboards,Other API entries,289,0x583810,0x180583810,0x582c10,EOS_Leaderboards_LeaderboardUserScore_Release,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_QueryLeaderboardDefinitions,EOS / Leaderboards,Other API entries,290,0x696e00,0x180696e00,0x696200,EOS_Leaderboards_QueryLeaderboardDefinitions,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_QueryLeaderboardRanks,EOS / Leaderboards,Other API entries,291,0x697010,0x180697010,0x696410,EOS_Leaderboards_QueryLeaderboardRanks,,docs/functions/eos-leaderboards/001.md
+EOS_Leaderboards_QueryLeaderboardUserScores,EOS / Leaderboards,Other API entries,292,0x697220,0x180697220,0x696620,EOS_Leaderboards_QueryLeaderboardUserScores,,docs/functions/eos-leaderboards/001.md
+EOS_LobbyDetails_CopyAttributeByIndex,EOS / LobbyDetails,Other API entries,293,0x699230,0x180699230,0x698630,EOS_LobbyDetails_CopyAttributeByIndex,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_CopyAttributeByKey,EOS / LobbyDetails,Other API entries,294,0x6992a0,0x1806992a0,0x6986a0,EOS_LobbyDetails_CopyAttributeByKey,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_CopyInfo,EOS / LobbyDetails,Other API entries,295,0x6990e0,0x1806990e0,0x6984e0,EOS_LobbyDetails_CopyInfo,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_CopyMemberAttributeByIndex,EOS / LobbyDetails,Other API entries,296,0x699460,0x180699460,0x698860,EOS_LobbyDetails_CopyMemberAttributeByIndex,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_CopyMemberAttributeByKey,EOS / LobbyDetails,Other API entries,297,0x6994d0,0x1806994d0,0x6988d0,EOS_LobbyDetails_CopyMemberAttributeByKey,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_CopyMemberInfo,EOS / LobbyDetails,Other API entries,298,0x699150,0x180699150,0x698550,EOS_LobbyDetails_CopyMemberInfo,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_GetAttributeCount,EOS / LobbyDetails,Other API entries,299,0x6991c0,0x1806991c0,0x6985c0,EOS_LobbyDetails_GetAttributeCount,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_GetLobbyOwner,EOS / LobbyDetails,Other API entries,300,0x699070,0x180699070,0x698470,EOS_LobbyDetails_GetLobbyOwner,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_GetMemberAttributeCount,EOS / LobbyDetails,Other API entries,301,0x6993f0,0x1806993f0,0x6987f0,EOS_LobbyDetails_GetMemberAttributeCount,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_GetMemberByIndex,EOS / LobbyDetails,Other API entries,302,0x699380,0x180699380,0x698780,EOS_LobbyDetails_GetMemberByIndex,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_GetMemberCount,EOS / LobbyDetails,Other API entries,303,0x699310,0x180699310,0x698710,EOS_LobbyDetails_GetMemberCount,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_Info_Release,EOS / LobbyDetails,Other API entries,304,0x781650,0x180781650,0x780a50,EOS_LobbyDetails_Info_Release,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_MemberInfo_Release,EOS / LobbyDetails,Other API entries,305,0x7816d0,0x1807816d0,0x780ad0,EOS_LobbyDetails_MemberInfo_Release,,docs/functions/eos-lobbydetails/001.md
+EOS_LobbyDetails_Release,EOS / LobbyDetails,Other API entries,306,0x73a330,0x18073a330,0x739730,EOS_SessionSearch_Release,,docs/functions/eos-sessionsearch/001.md
+EOS_LobbyModification_AddAttribute,EOS / LobbyModification,Other API entries,307,0x698e40,0x180698e40,0x698240,EOS_LobbyModification_AddAttribute,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbyModification_AddMemberAttribute,EOS / LobbyModification,Other API entries,308,0x698f20,0x180698f20,0x698320,EOS_LobbyModification_AddMemberAttribute,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbyModification_Release,EOS / LobbyModification,Other API entries,309,0x73a330,0x18073a330,0x739730,EOS_SessionSearch_Release,,docs/functions/eos-sessionsearch/001.md
+EOS_LobbyModification_RemoveAttribute,EOS / LobbyModification,Other API entries,310,0x698eb0,0x180698eb0,0x6982b0,EOS_LobbyModification_RemoveAttribute,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbyModification_RemoveMemberAttribute,EOS / LobbyModification,Other API entries,311,0x698f90,0x180698f90,0x698390,EOS_LobbyModification_RemoveMemberAttribute,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbyModification_SetAllowedPlatformIds,EOS / LobbyModification,Other API entries,312,0x699000,0x180699000,0x698400,EOS_LobbyModification_SetAllowedPlatformIds,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbyModification_SetBucketId,EOS / LobbyModification,Other API entries,313,0x698c80,0x180698c80,0x698080,EOS_LobbyModification_SetBucketId,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbyModification_SetInvitesAllowed,EOS / LobbyModification,Other API entries,314,0x698dd0,0x180698dd0,0x6981d0,EOS_LobbyModification_SetInvitesAllowed,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbyModification_SetMaxMembers,EOS / LobbyModification,Other API entries,315,0x698d60,0x180698d60,0x698160,EOS_LobbyModification_SetMaxMembers,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbyModification_SetPermissionLevel,EOS / LobbyModification,Other API entries,316,0x698cf0,0x180698cf0,0x6980f0,EOS_LobbyModification_SetPermissionLevel,,docs/functions/eos-lobbymodification/001.md
+EOS_LobbySearch_CopySearchResultByIndex,EOS / LobbySearch,Other API entries,317,0x6998a0,0x1806998a0,0x698ca0,EOS_LobbySearch_CopySearchResultByIndex,,docs/functions/eos-lobbysearch/001.md
+EOS_LobbySearch_Find,EOS / LobbySearch,Other API entries,318,0x699540,0x180699540,0x698940,EOS_LobbySearch_Find,,docs/functions/eos-lobbysearch/001.md
+EOS_LobbySearch_GetSearchResultCount,EOS / LobbySearch,Other API entries,319,0x699830,0x180699830,0x698c30,EOS_LobbySearch_GetSearchResultCount,,docs/functions/eos-lobbysearch/001.md
+EOS_LobbySearch_Release,EOS / LobbySearch,Other API entries,320,0x73a3b0,0x18073a3b0,0x7397b0,EOS_LobbySearch_Release,,docs/functions/eos-lobbysearch/001.md
+EOS_LobbySearch_RemoveParameter,EOS / LobbySearch,Other API entries,321,0x699750,0x180699750,0x698b50,EOS_LobbySearch_RemoveParameter,,docs/functions/eos-lobbysearch/001.md
+EOS_LobbySearch_SetLobbyId,EOS / LobbySearch,Other API entries,322,0x699600,0x180699600,0x698a00,EOS_LobbySearch_SetLobbyId,,docs/functions/eos-lobbysearch/001.md
+EOS_LobbySearch_SetMaxResults,EOS / LobbySearch,Other API entries,323,0x6997c0,0x1806997c0,0x698bc0,EOS_LobbySearch_SetMaxResults,,docs/functions/eos-lobbysearch/001.md
+EOS_LobbySearch_SetParameter,EOS / LobbySearch,Other API entries,324,0x6996e0,0x1806996e0,0x698ae0,EOS_LobbySearch_SetParameter,,docs/functions/eos-lobbysearch/001.md
+EOS_LobbySearch_SetTargetUserId,EOS / LobbySearch,Other API entries,325,0x699670,0x180699670,0x698a70,EOS_LobbySearch_SetTargetUserId,,docs/functions/eos-lobbysearch/001.md
+EOS_Lobby_AddNotifyJoinLobbyAccepted,EOS / Lobby,Notifications,326,0x6984a0,0x1806984a0,0x6978a0,EOS_Lobby_AddNotifyJoinLobbyAccepted,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifyLeaveLobbyRequested,EOS / Lobby,Notifications,327,0x698b90,0x180698b90,0x697f90,EOS_Lobby_AddNotifyLeaveLobbyRequested,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifyLobbyInviteAccepted,EOS / Lobby,Notifications,328,0x6982c0,0x1806982c0,0x6976c0,EOS_Lobby_AddNotifyLobbyInviteAccepted,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifyLobbyInviteReceived,EOS / Lobby,Notifications,329,0x6981d0,0x1806981d0,0x6975d0,EOS_Lobby_AddNotifyLobbyInviteReceived,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifyLobbyInviteRejected,EOS / Lobby,Notifications,330,0x6983b0,0x1806983b0,0x6977b0,EOS_Lobby_AddNotifyLobbyInviteRejected,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifyLobbyMemberStatusReceived,EOS / Lobby,Notifications,331,0x697d40,0x180697d40,0x697140,EOS_Lobby_AddNotifyLobbyMemberStatusReceived,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifyLobbyMemberUpdateReceived,EOS / Lobby,Notifications,332,0x697c50,0x180697c50,0x697050,EOS_Lobby_AddNotifyLobbyMemberUpdateReceived,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifyLobbyUpdateReceived,EOS / Lobby,Notifications,333,0x697b60,0x180697b60,0x696f60,EOS_Lobby_AddNotifyLobbyUpdateReceived,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifyRTCRoomConnectionChanged,EOS / Lobby,Notifications,334,0x6989a0,0x1806989a0,0x697da0,EOS_Lobby_AddNotifyRTCRoomConnectionChanged,,docs/functions/eos-lobby/001.md
+EOS_Lobby_AddNotifySendLobbyNativeInviteRequested,EOS / Lobby,Notifications,335,0x698590,0x180698590,0x697990,EOS_Lobby_AddNotifySendLobbyNativeInviteRequested,,docs/functions/eos-lobby/001.md
+EOS_Lobby_Attribute_Release,EOS / Lobby,Other API entries,336,0x7815b0,0x1807815b0,0x7809b0,EOS_SessionDetails_Attribute_Release,,docs/functions/eos-sessiondetails/001.md
+EOS_Lobby_CopyLobbyDetailsHandle,EOS / Lobby,Other API entries,337,0x698760,0x180698760,0x697b60,EOS_Lobby_CopyLobbyDetailsHandle,,docs/functions/eos-lobby/001.md
+EOS_Lobby_CopyLobbyDetailsHandleByInviteId,EOS / Lobby,Other API entries,338,0x698680,0x180698680,0x697a80,EOS_Lobby_CopyLobbyDetailsHandleByInviteId,,docs/functions/eos-lobby/001.md
+EOS_Lobby_CopyLobbyDetailsHandleByUiEventId,EOS / Lobby,Other API entries,339,0x6986f0,0x1806986f0,0x697af0,EOS_Lobby_CopyLobbyDetailsHandleByUiEventId,,docs/functions/eos-lobby/001.md
+EOS_Lobby_CreateLobby,EOS / Lobby,Other API entries,340,0x697430,0x180697430,0x696830,EOS_Lobby_CreateLobby,,docs/functions/eos-lobby/001.md
+EOS_Lobby_CreateLobbySearch,EOS / Lobby,Other API entries,341,0x698160,0x180698160,0x697560,EOS_Lobby_CreateLobbySearch,,docs/functions/eos-lobby/001.md
+EOS_Lobby_DestroyLobby,EOS / Lobby,Other API entries,342,0x6974f0,0x1806974f0,0x6968f0,EOS_Lobby_DestroyLobby,,docs/functions/eos-lobby/001.md
+EOS_Lobby_GetConnectString,EOS / Lobby,Other API entries,343,0x698a90,0x180698a90,0x697e90,EOS_Lobby_GetConnectString,,docs/functions/eos-lobby/001.md
+EOS_Lobby_GetInviteCount,EOS / Lobby,Other API entries,344,0x698070,0x180698070,0x697470,EOS_Lobby_GetInviteCount,,docs/functions/eos-lobby/001.md
+EOS_Lobby_GetInviteIdByIndex,EOS / Lobby,Other API entries,345,0x6980e0,0x1806980e0,0x6974e0,EOS_Lobby_GetInviteIdByIndex,,docs/functions/eos-lobby/001.md
+EOS_Lobby_GetRTCRoomName,EOS / Lobby,Other API entries,346,0x6987d0,0x1806987d0,0x697bd0,EOS_Lobby_GetRTCRoomName,,docs/functions/eos-lobby/001.md
+EOS_Lobby_HardMuteMember,EOS / Lobby,Other API entries,347,0x697aa0,0x180697aa0,0x696ea0,EOS_Lobby_HardMuteMember,,docs/functions/eos-lobby/001.md
+EOS_Lobby_IsRTCRoomConnected,EOS / Lobby,Other API entries,348,0x698930,0x180698930,0x697d30,EOS_Lobby_IsRTCRoomConnected,,docs/functions/eos-lobby/001.md
+EOS_Lobby_JoinLobby,EOS / Lobby,Other API entries,349,0x6975b0,0x1806975b0,0x6969b0,EOS_Lobby_JoinLobby,,docs/functions/eos-lobby/001.md
+EOS_Lobby_JoinLobbyById,EOS / Lobby,Other API entries,350,0x697670,0x180697670,0x696a70,EOS_Lobby_JoinLobbyById,,docs/functions/eos-lobby/001.md
+EOS_Lobby_JoinRTCRoom,EOS / Lobby,Other API entries,351,0x698850,0x180698850,0x697c50,EOS_Lobby_JoinRTCRoom,,docs/functions/eos-lobby/001.md
+EOS_Lobby_KickMember,EOS / Lobby,Other API entries,352,0x6979e0,0x1806979e0,0x696de0,EOS_Lobby_KickMember,,docs/functions/eos-lobby/001.md
+EOS_Lobby_LeaveLobby,EOS / Lobby,Other API entries,353,0x697730,0x180697730,0x696b30,EOS_Lobby_LeaveLobby,,docs/functions/eos-lobby/001.md
+EOS_Lobby_LeaveRTCRoom,EOS / Lobby,Other API entries,354,0x6988c0,0x1806988c0,0x697cc0,EOS_Lobby_LeaveRTCRoom,,docs/functions/eos-lobby/001.md
+EOS_Lobby_ParseConnectString,EOS / Lobby,Other API entries,355,0x698b10,0x180698b10,0x697f10,EOS_Lobby_ParseConnectString,,docs/functions/eos-lobby/001.md
+EOS_Lobby_PromoteMember,EOS / Lobby,Other API entries,356,0x697920,0x180697920,0x696d20,EOS_Lobby_PromoteMember,,docs/functions/eos-lobby/001.md
+EOS_Lobby_QueryInvites,EOS / Lobby,Other API entries,357,0x697fb0,0x180697fb0,0x6973b0,EOS_Lobby_QueryInvites,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RejectInvite,EOS / Lobby,Other API entries,358,0x697ef0,0x180697ef0,0x6972f0,EOS_Lobby_RejectInvite,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyJoinLobbyAccepted,EOS / Lobby,Notifications,359,0x698530,0x180698530,0x697930,EOS_Lobby_RemoveNotifyJoinLobbyAccepted,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyLeaveLobbyRequested,EOS / Lobby,Notifications,360,0x698c20,0x180698c20,0x698020,EOS_Lobby_RemoveNotifyLeaveLobbyRequested,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyLobbyInviteAccepted,EOS / Lobby,Notifications,361,0x698350,0x180698350,0x697750,EOS_Lobby_RemoveNotifyLobbyInviteAccepted,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyLobbyInviteReceived,EOS / Lobby,Notifications,362,0x698260,0x180698260,0x697660,EOS_Lobby_RemoveNotifyLobbyInviteReceived,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyLobbyInviteRejected,EOS / Lobby,Notifications,363,0x698440,0x180698440,0x697840,EOS_Lobby_RemoveNotifyLobbyInviteRejected,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyLobbyMemberStatusReceived,EOS / Lobby,Notifications,364,0x697dd0,0x180697dd0,0x6971d0,EOS_Lobby_RemoveNotifyLobbyMemberStatusReceived,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyLobbyMemberUpdateReceived,EOS / Lobby,Notifications,365,0x697ce0,0x180697ce0,0x6970e0,EOS_Lobby_RemoveNotifyLobbyMemberUpdateReceived,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyLobbyUpdateReceived,EOS / Lobby,Notifications,366,0x697bf0,0x180697bf0,0x696ff0,EOS_Lobby_RemoveNotifyLobbyUpdateReceived,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifyRTCRoomConnectionChanged,EOS / Lobby,Notifications,367,0x698a30,0x180698a30,0x697e30,EOS_Lobby_RemoveNotifyRTCRoomConnectionChanged,,docs/functions/eos-lobby/001.md
+EOS_Lobby_RemoveNotifySendLobbyNativeInviteRequested,EOS / Lobby,Notifications,368,0x698620,0x180698620,0x697a20,EOS_Lobby_RemoveNotifySendLobbyNativeInviteRequested,,docs/functions/eos-lobby/001.md
+EOS_Lobby_SendInvite,EOS / Lobby,Other API entries,369,0x697e30,0x180697e30,0x697230,EOS_Lobby_SendInvite,,docs/functions/eos-lobby/001.md
+EOS_Lobby_UpdateLobby,EOS / Lobby,Other API entries,370,0x697860,0x180697860,0x696c60,EOS_Lobby_UpdateLobby,,docs/functions/eos-lobby/001.md
+EOS_Lobby_UpdateLobbyModification,EOS / Lobby,Other API entries,371,0x6977f0,0x1806977f0,0x696bf0,EOS_Lobby_UpdateLobbyModification,,docs/functions/eos-lobby/001.md
+EOS_Logging_SetCallback,EOS / Logging,Event logging,372,0x7b5980,0x1807b5980,0x7b4d80,EOS_Logging_SetCallback,,docs/functions/eos-logging/001.md
+EOS_Logging_SetLogLevel,EOS / Logging,Event logging,373,0x7b59a0,0x1807b59a0,0x7b4da0,EOS_Logging_SetLogLevel,,docs/functions/eos-logging/001.md
+EOS_Mercury_Initialize,EOS / Mercury,Other API entries,374,0xd53c70,0x180d53c70,0xd53070,EOS_Mercury_Initialize,,docs/functions/eos-mercury/001.md
+EOS_Mercury_Shutdown,EOS / Mercury,Other API entries,375,0xd54100,0x180d54100,0xd53500,EOS_Mercury_Shutdown,,docs/functions/eos-mercury/001.md
+EOS_Mercury_Tick,EOS / Mercury,Other API entries,376,0xd54270,0x180d54270,0xd53670,EOS_Mercury_Tick,,docs/functions/eos-mercury/001.md
+EOS_Metrics_BeginPlayerSession,EOS / Metrics,Other API entries,377,0x699910,0x180699910,0x698d10,EOS_Metrics_BeginPlayerSession,,docs/functions/eos-metrics/001.md
+EOS_Metrics_EndPlayerSession,EOS / Metrics,Other API entries,378,0x699980,0x180699980,0x698d80,EOS_Metrics_EndPlayerSession,,docs/functions/eos-metrics/001.md
+EOS_Mods_CopyModInfo,EOS / Mods,Other API entries,379,0x699c60,0x180699c60,0x699060,EOS_Mods_CopyModInfo,,docs/functions/eos-mods/001.md
+EOS_Mods_EnumerateMods,EOS / Mods,Other API entries,380,0x699b90,0x180699b90,0x698f90,EOS_Mods_EnumerateMods,,docs/functions/eos-mods/001.md
+EOS_Mods_InstallMod,EOS / Mods,Other API entries,381,0x6999f0,0x1806999f0,0x698df0,EOS_Mods_InstallMod,,docs/functions/eos-mods/001.md
+EOS_Mods_ModInfo_Release,EOS / Mods,Other API entries,382,0x7c1430,0x1807c1430,0x7c0830,EOS_Mods_ModInfo_Release,,docs/functions/eos-mods/001.md
+EOS_Mods_UninstallMod,EOS / Mods,Other API entries,383,0x699ac0,0x180699ac0,0x698ec0,EOS_Mods_UninstallMod,,docs/functions/eos-mods/001.md
+EOS_Mods_UpdateMod,EOS / Mods,Other API entries,384,0x699cd0,0x180699cd0,0x6990d0,EOS_Mods_UpdateMod,,docs/functions/eos-mods/001.md
+EOS_P2P_AcceptConnection,EOS / P2P,Other API entries,385,0x69a280,0x18069a280,0x699680,EOS_P2P_AcceptConnection,,docs/functions/eos-p2p/001.md
+EOS_P2P_AddNotifyIncomingPacketQueueFull,EOS / P2P,Notifications,386,0x69a7b0,0x18069a7b0,0x699bb0,EOS_P2P_AddNotifyIncomingPacketQueueFull,,docs/functions/eos-p2p/001.md
+EOS_P2P_AddNotifyPeerConnectionClosed,EOS / P2P,Notifications,387,0x69a1b0,0x18069a1b0,0x6995b0,EOS_P2P_AddNotifyPeerConnectionClosed,,docs/functions/eos-p2p/001.md
+EOS_P2P_AddNotifyPeerConnectionEstablished,EOS / P2P,Notifications,388,0x69a010,0x18069a010,0x699410,EOS_P2P_AddNotifyPeerConnectionEstablished,,docs/functions/eos-p2p/001.md
+EOS_P2P_AddNotifyPeerConnectionInterrupted,EOS / P2P,Notifications,389,0x69a0e0,0x18069a0e0,0x6994e0,EOS_P2P_AddNotifyPeerConnectionInterrupted,,docs/functions/eos-p2p/001.md
+EOS_P2P_AddNotifyPeerConnectionRequest,EOS / P2P,Notifications,390,0x699f40,0x180699f40,0x699340,EOS_P2P_AddNotifyPeerConnectionRequest,,docs/functions/eos-p2p/001.md
+EOS_P2P_ClearPacketQueue,EOS / P2P,Other API entries,391,0x69a880,0x18069a880,0x699c80,EOS_P2P_ClearPacketQueue,,docs/functions/eos-p2p/001.md
+EOS_P2P_CloseConnection,EOS / P2P,Other API entries,392,0x69a2f0,0x18069a2f0,0x6996f0,EOS_P2P_CloseConnection,,docs/functions/eos-p2p/001.md
+EOS_P2P_CloseConnections,EOS / P2P,Other API entries,393,0x69a360,0x18069a360,0x699760,EOS_P2P_CloseConnections,,docs/functions/eos-p2p/001.md
+EOS_P2P_GetNATType,EOS / P2P,Other API entries,394,0x69a490,0x18069a490,0x699890,EOS_P2P_GetNATType,,docs/functions/eos-p2p/001.md
+EOS_P2P_GetNextReceivedPacketSize,EOS / P2P,Other API entries,395,0x699e10,0x180699e10,0x699210,EOS_P2P_GetNextReceivedPacketSize,,docs/functions/eos-p2p/001.md
+EOS_P2P_GetPacketQueueInfo,EOS / P2P,Other API entries,396,0x69a740,0x18069a740,0x699b40,EOS_P2P_GetPacketQueueInfo,,docs/functions/eos-p2p/001.md
+EOS_P2P_GetPortRange,EOS / P2P,Other API entries,397,0x69a650,0x18069a650,0x699a50,EOS_P2P_GetPortRange,,docs/functions/eos-p2p/001.md
+EOS_P2P_GetRelayControl,EOS / P2P,Other API entries,398,0x69a570,0x18069a570,0x699970,EOS_P2P_GetRelayControl,,docs/functions/eos-p2p/001.md
+EOS_P2P_QueryNATType,EOS / P2P,Other API entries,399,0x69a3d0,0x18069a3d0,0x6997d0,EOS_P2P_QueryNATType,,docs/functions/eos-p2p/001.md
+EOS_P2P_ReceivePacket,EOS / P2P,Other API entries,400,0x699e80,0x180699e80,0x699280,EOS_P2P_ReceivePacket,,docs/functions/eos-p2p/001.md
+EOS_P2P_RemoveNotifyIncomingPacketQueueFull,EOS / P2P,Notifications,401,0x69a820,0x18069a820,0x699c20,EOS_P2P_RemoveNotifyIncomingPacketQueueFull,,docs/functions/eos-p2p/001.md
+EOS_P2P_RemoveNotifyPeerConnectionClosed,EOS / P2P,Notifications,402,0x69a220,0x18069a220,0x699620,EOS_P2P_RemoveNotifyPeerConnectionClosed,,docs/functions/eos-p2p/001.md
+EOS_P2P_RemoveNotifyPeerConnectionEstablished,EOS / P2P,Notifications,403,0x69a080,0x18069a080,0x699480,EOS_P2P_RemoveNotifyPeerConnectionEstablished,,docs/functions/eos-p2p/001.md
+EOS_P2P_RemoveNotifyPeerConnectionInterrupted,EOS / P2P,Notifications,404,0x69a150,0x18069a150,0x699550,EOS_P2P_RemoveNotifyPeerConnectionInterrupted,,docs/functions/eos-p2p/001.md
+EOS_P2P_RemoveNotifyPeerConnectionRequest,EOS / P2P,Notifications,405,0x699fb0,0x180699fb0,0x6993b0,EOS_P2P_RemoveNotifyPeerConnectionRequest,,docs/functions/eos-p2p/001.md
+EOS_P2P_SendPacket,EOS / P2P,Other API entries,406,0x699da0,0x180699da0,0x6991a0,EOS_P2P_SendPacket,,docs/functions/eos-p2p/001.md
+EOS_P2P_SetPacketQueueSize,EOS / P2P,Other API entries,407,0x69a6d0,0x18069a6d0,0x699ad0,EOS_P2P_SetPacketQueueSize,,docs/functions/eos-p2p/001.md
+EOS_P2P_SetPortRange,EOS / P2P,Other API entries,408,0x69a5e0,0x18069a5e0,0x6999e0,EOS_P2P_SetPortRange,,docs/functions/eos-p2p/001.md
+EOS_P2P_SetRelayControl,EOS / P2P,Other API entries,409,0x69a500,0x18069a500,0x699900,EOS_P2P_SetRelayControl,,docs/functions/eos-p2p/001.md
+EOS_Platform_CheckForLauncherAndRestart,EOS / Platform,Other API entries,410,0x69b630,0x18069b630,0x69aa30,EOS_Platform_CheckForLauncherAndRestart,,docs/functions/eos-platform/001.md
+EOS_Platform_Create,EOS / Platform,Other API entries,411,0x5866a0,0x1805866a0,0x585aa0,EOS_Platform_Create,,docs/functions/eos-platform/001.md
+EOS_Platform_GetAchievementsInterface,EOS / Platform,Other API entries,412,0x69aef0,0x18069aef0,0x69a2f0,EOS_Platform_GetAchievementsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetActiveCountryCode,EOS / Platform,Other API entries,413,0x69b370,0x18069b370,0x69a770,EOS_Platform_GetActiveCountryCode,,docs/functions/eos-platform/001.md
+EOS_Platform_GetActiveLocaleCode,EOS / Platform,Other API entries,414,0x69b3f0,0x18069b3f0,0x69a7f0,EOS_Platform_GetActiveLocaleCode,,docs/functions/eos-platform/001.md
+EOS_Platform_GetAntiCheatClientInterface,EOS / Platform,Other API entries,415,0x69b070,0x18069b070,0x69a470,EOS_Platform_GetAntiCheatClientInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetAntiCheatServerInterface,EOS / Platform,Other API entries,416,0x69b0d0,0x18069b0d0,0x69a4d0,EOS_Platform_GetAntiCheatServerInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetApplicationStatus,EOS / Platform,Other API entries,417,0x69b780,0x18069b780,0x69ab80,EOS_Platform_GetApplicationStatus,,docs/functions/eos-platform/001.md
+EOS_Platform_GetAuthInterface,EOS / Platform,Other API entries,418,0x69a9b0,0x18069a9b0,0x699db0,EOS_Platform_GetAuthInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetConnectInterface,EOS / Platform,Other API entries,419,0x69aa10,0x18069aa10,0x699e10,EOS_Platform_GetConnectInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetCustomInvitesInterface,EOS / Platform,Other API entries,420,0x69b2b0,0x18069b2b0,0x69a6b0,EOS_Platform_GetCustomInvitesInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetDesktopCrossplayStatus,EOS / Platform,Other API entries,421,0x69b6a0,0x18069b6a0,0x69aaa0,EOS_Platform_GetDesktopCrossplayStatus,,docs/functions/eos-platform/001.md
+EOS_Platform_GetEcomInterface,EOS / Platform,Other API entries,422,0x69aa70,0x18069aa70,0x699e70,EOS_Platform_GetEcomInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetFriendsInterface,EOS / Platform,Other API entries,423,0x69ab30,0x18069ab30,0x699f30,EOS_Platform_GetFriendsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetIntegratedPlatformInterface,EOS / Platform,Other API entries,424,0x69b310,0x18069b310,0x69a710,EOS_Platform_GetIntegratedPlatformInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetKWSInterface,EOS / Platform,Other API entries,425,0x69b250,0x18069b250,0x69a650,EOS_Platform_GetKWSInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetLeaderboardsInterface,EOS / Platform,Other API entries,426,0x69afb0,0x18069afb0,0x69a3b0,EOS_Platform_GetLeaderboardsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetLobbyInterface,EOS / Platform,Other API entries,427,0x69ac50,0x18069ac50,0x69a050,EOS_Platform_GetLobbyInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetMetricsInterface,EOS / Platform,Other API entries,428,0x69a950,0x18069a950,0x699d50,EOS_Platform_GetMetricsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetModsInterface,EOS / Platform,Other API entries,429,0x69b010,0x18069b010,0x69a410,EOS_Platform_GetModsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetNetworkStatus,EOS / Platform,Other API entries,430,0x69b850,0x18069b850,0x69ac50,EOS_Platform_GetNetworkStatus,,docs/functions/eos-platform/001.md
+EOS_Platform_GetOverrideCountryCode,EOS / Platform,Other API entries,431,0x69b470,0x18069b470,0x69a870,EOS_Platform_GetOverrideCountryCode,,docs/functions/eos-platform/001.md
+EOS_Platform_GetOverrideLocaleCode,EOS / Platform,Other API entries,432,0x69b4e0,0x18069b4e0,0x69a8e0,EOS_Platform_GetOverrideLocaleCode,,docs/functions/eos-platform/001.md
+EOS_Platform_GetP2PInterface,EOS / Platform,Other API entries,433,0x69ad10,0x18069ad10,0x69a110,EOS_Platform_GetP2PInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetPlayerDataStorageInterface,EOS / Platform,Other API entries,434,0x69ae30,0x18069ae30,0x69a230,EOS_Platform_GetPlayerDataStorageInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetPresenceInterface,EOS / Platform,Other API entries,435,0x69ab90,0x18069ab90,0x699f90,EOS_Platform_GetPresenceInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetProgressionSnapshotInterface,EOS / Platform,Other API entries,436,0x69b130,0x18069b130,0x69a530,EOS_Platform_GetProgressionSnapshotInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetRTCAdminInterface,EOS / Platform,Other API entries,437,0x69add0,0x18069add0,0x69a1d0,EOS_Platform_GetRTCAdminInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetRTCInterface,EOS / Platform,Other API entries,438,0x69ad70,0x18069ad70,0x69a170,EOS_Platform_GetRTCInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetReportsInterface,EOS / Platform,Other API entries,439,0x69b190,0x18069b190,0x69a590,EOS_Platform_GetReportsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetSanctionsInterface,EOS / Platform,Other API entries,440,0x69b1f0,0x18069b1f0,0x69a5f0,EOS_Platform_GetSanctionsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetSessionsInterface,EOS / Platform,Other API entries,441,0x69abf0,0x18069abf0,0x699ff0,EOS_Platform_GetSessionsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetStatsInterface,EOS / Platform,Other API entries,442,0x69af50,0x18069af50,0x69a350,EOS_Platform_GetStatsInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetTitleStorageInterface,EOS / Platform,Other API entries,443,0x69ae90,0x18069ae90,0x69a290,EOS_Platform_GetTitleStorageInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetUIInterface,EOS / Platform,Other API entries,444,0x69aad0,0x18069aad0,0x699ed0,EOS_Platform_GetUIInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_GetUserInfoInterface,EOS / Platform,Other API entries,445,0x69acb0,0x18069acb0,0x69a0b0,EOS_Platform_GetUserInfoInterface,,docs/functions/eos-platform/001.md
+EOS_Platform_Release,EOS / Platform,Other API entries,446,0x586e90,0x180586e90,0x586290,EOS_Platform_Release,,docs/functions/eos-platform/001.md
+EOS_Platform_SetApplicationStatus,EOS / Platform,Other API entries,447,0x69b710,0x18069b710,0x69ab10,EOS_Platform_SetApplicationStatus,,docs/functions/eos-platform/001.md
+EOS_Platform_SetNetworkStatus,EOS / Platform,Other API entries,448,0x69b7e0,0x18069b7e0,0x69abe0,EOS_Platform_SetNetworkStatus,,docs/functions/eos-platform/001.md
+EOS_Platform_SetOverrideCountryCode,EOS / Platform,Other API entries,449,0x69b550,0x18069b550,0x69a950,EOS_Platform_SetOverrideCountryCode,,docs/functions/eos-platform/001.md
+EOS_Platform_SetOverrideLocaleCode,EOS / Platform,Other API entries,450,0x69b5c0,0x18069b5c0,0x69a9c0,EOS_Platform_SetOverrideLocaleCode,,docs/functions/eos-platform/001.md
+EOS_Platform_Tick,EOS / Platform,Other API entries,451,0x69a8f0,0x18069a8f0,0x699cf0,EOS_Platform_Tick,,docs/functions/eos-platform/001.md
+EOS_PlayerDataStorageFileTransferRequest_CancelRequest,EOS / PlayerDataStorageFileTransferRequest,Other API entries,452,0x69bf80,0x18069bf80,0x69b380,EOS_PlayerDataStorageFileTransferRequest_CancelRequest,,docs/functions/eos-playerdatastoragefiletransferrequest/001.md
+EOS_PlayerDataStorageFileTransferRequest_GetFileRequestState,EOS / PlayerDataStorageFileTransferRequest,Other API entries,453,0x69beb0,0x18069beb0,0x69b2b0,EOS_PlayerDataStorageFileTransferRequest_GetFileRequestState,,docs/functions/eos-playerdatastoragefiletransferrequest/001.md
+EOS_PlayerDataStorageFileTransferRequest_GetFilename,EOS / PlayerDataStorageFileTransferRequest,Other API entries,454,0x69bf10,0x18069bf10,0x69b310,EOS_PlayerDataStorageFileTransferRequest_GetFilename,,docs/functions/eos-playerdatastoragefiletransferrequest/001.md
+EOS_PlayerDataStorageFileTransferRequest_Release,EOS / PlayerDataStorageFileTransferRequest,Other API entries,455,0x73a330,0x18073a330,0x739730,EOS_SessionSearch_Release,,docs/functions/eos-sessionsearch/001.md
+EOS_PlayerDataStorage_CopyFileMetadataAtIndex,EOS / PlayerDataStorage,Other API entries,456,0x69bb10,0x18069bb10,0x69af10,EOS_PlayerDataStorage_CopyFileMetadataAtIndex,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_CopyFileMetadataByFilename,EOS / PlayerDataStorage,Other API entries,457,0x69ba30,0x18069ba30,0x69ae30,EOS_PlayerDataStorage_CopyFileMetadataByFilename,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_DeleteCache,EOS / PlayerDataStorage,Other API entries,458,0x69be20,0x18069be20,0x69b220,EOS_PlayerDataStorage_DeleteCache,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_DeleteFile,EOS / PlayerDataStorage,Other API entries,459,0x69bc40,0x18069bc40,0x69b040,EOS_PlayerDataStorage_DeleteFile,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_DuplicateFile,EOS / PlayerDataStorage,Other API entries,460,0x69bb80,0x18069bb80,0x69af80,EOS_PlayerDataStorage_DuplicateFile,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_FileMetadata_Release,EOS / PlayerDataStorage,Other API entries,461,0x8647c0,0x1808647c0,0x863bc0,EOS_TitleStorage_FileMetadata_Release,,docs/functions/eos-titlestorage/001.md
+EOS_PlayerDataStorage_GetFileMetadataCount,EOS / PlayerDataStorage,Other API entries,462,0x69baa0,0x18069baa0,0x69aea0,EOS_PlayerDataStorage_GetFileMetadataCount,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_QueryFile,EOS / PlayerDataStorage,Other API entries,463,0x69b8b0,0x18069b8b0,0x69acb0,EOS_PlayerDataStorage_QueryFile,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_QueryFileList,EOS / PlayerDataStorage,Other API entries,464,0x69b970,0x18069b970,0x69ad70,EOS_PlayerDataStorage_QueryFileList,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_ReadFile,EOS / PlayerDataStorage,Other API entries,465,0x69bd00,0x18069bd00,0x69b100,EOS_PlayerDataStorage_ReadFile,,docs/functions/eos-playerdatastorage/001.md
+EOS_PlayerDataStorage_WriteFile,EOS / PlayerDataStorage,Other API entries,466,0x69bd90,0x18069bd90,0x69b190,EOS_PlayerDataStorage_WriteFile,,docs/functions/eos-playerdatastorage/001.md
+EOS_PresenceModification_DeleteData,EOS / PresenceModification,Other API entries,467,0x69c7a0,0x18069c7a0,0x69bba0,EOS_PresenceModification_DeleteData,,docs/functions/eos-presencemodification/001.md
+EOS_PresenceModification_Release,EOS / PresenceModification,Other API entries,468,0x52bd70,0x18052bd70,0x52b170,EOS_PresenceModification_Release,,docs/functions/eos-presencemodification/001.md
+EOS_PresenceModification_SetData,EOS / PresenceModification,Other API entries,469,0x69c730,0x18069c730,0x69bb30,EOS_PresenceModification_SetData,,docs/functions/eos-presencemodification/001.md
+EOS_PresenceModification_SetJoinInfo,EOS / PresenceModification,Other API entries,470,0x69c810,0x18069c810,0x69bc10,EOS_PresenceModification_SetJoinInfo,,docs/functions/eos-presencemodification/001.md
+EOS_PresenceModification_SetRawRichText,EOS / PresenceModification,Other API entries,471,0x69c6c0,0x18069c6c0,0x69bac0,EOS_PresenceModification_SetRawRichText,,docs/functions/eos-presencemodification/001.md
+EOS_PresenceModification_SetStatus,EOS / PresenceModification,Other API entries,472,0x69c570,0x18069c570,0x69b970,EOS_PresenceModification_SetStatus,,docs/functions/eos-presencemodification/001.md
+EOS_PresenceModification_SetTemplateData,EOS / PresenceModification,Other API entries,473,0x69c650,0x18069c650,0x69ba50,EOS_PresenceModification_SetTemplateData,,docs/functions/eos-presencemodification/001.md
+EOS_PresenceModification_SetTemplateId,EOS / PresenceModification,Other API entries,474,0x69c5e0,0x18069c5e0,0x69b9e0,EOS_PresenceModification_SetTemplateId,,docs/functions/eos-presencemodification/001.md
+EOS_Presence_AddNotifyJoinGameAccepted,EOS / Presence,Notifications,475,0x69c410,0x18069c410,0x69b810,EOS_Presence_AddNotifyJoinGameAccepted,,docs/functions/eos-presence/001.md
+EOS_Presence_AddNotifyOnPresenceChanged,EOS / Presence,Notifications,476,0x69c320,0x18069c320,0x69b720,EOS_Presence_AddNotifyOnPresenceChanged,,docs/functions/eos-presence/001.md
+EOS_Presence_CopyPresence,EOS / Presence,Other API entries,477,0x69c180,0x18069c180,0x69b580,EOS_Presence_CopyPresence,,docs/functions/eos-presence/001.md
+EOS_Presence_CreatePresenceModification,EOS / Presence,Other API entries,478,0x69c1f0,0x18069c1f0,0x69b5f0,EOS_Presence_CreatePresenceModification,,docs/functions/eos-presence/001.md
+EOS_Presence_GetJoinInfo,EOS / Presence,Other API entries,479,0x69c500,0x18069c500,0x69b900,EOS_Presence_GetJoinInfo,,docs/functions/eos-presence/001.md
+EOS_Presence_HasExplicitPresence,EOS / Presence,Other API entries,480,0x69c110,0x18069c110,0x69b510,EOS_Presence_HasExplicitPresence,,docs/functions/eos-presence/001.md
+EOS_Presence_HasPresence,EOS / Presence,Other API entries,481,0x69c0a0,0x18069c0a0,0x69b4a0,EOS_Presence_HasPresence,,docs/functions/eos-presence/001.md
+EOS_Presence_Info_Release,EOS / Presence,Other API entries,482,0x875780,0x180875780,0x874b80,EOS_Presence_Info_Release,,docs/functions/eos-presence/001.md
+EOS_Presence_QueryPresence,EOS / Presence,Other API entries,483,0x69bfe0,0x18069bfe0,0x69b3e0,EOS_Presence_QueryPresence,,docs/functions/eos-presence/001.md
+EOS_Presence_RemoveNotifyJoinGameAccepted,EOS / Presence,Notifications,484,0x69c4a0,0x18069c4a0,0x69b8a0,EOS_Presence_RemoveNotifyJoinGameAccepted,,docs/functions/eos-presence/001.md
+EOS_Presence_RemoveNotifyOnPresenceChanged,EOS / Presence,Notifications,485,0x69c3b0,0x18069c3b0,0x69b7b0,EOS_Presence_RemoveNotifyOnPresenceChanged,,docs/functions/eos-presence/001.md
+EOS_Presence_SetPresence,EOS / Presence,Other API entries,486,0x69c260,0x18069c260,0x69b660,EOS_Presence_SetPresence,,docs/functions/eos-presence/001.md
+EOS_ProductUserId_FromString,EOS / ProductUserId,Other API entries,487,0xb09c40,0x180b09c40,0xb09040,EOS_ProductUserId_FromString,,docs/functions/eos-productuserid/001.md
+EOS_ProductUserId_IsValid,EOS / ProductUserId,Other API entries,488,0xb09b10,0x180b09b10,0xb08f10,EOS_ProductUserId_IsValid,,docs/functions/eos-productuserid/001.md
+EOS_ProductUserId_ToString,EOS / ProductUserId,Other API entries,489,0xb09b30,0x180b09b30,0xb08f30,EOS_ProductUserId_ToString,,docs/functions/eos-productuserid/001.md
+EOS_ProgressionSnapshot_AddProgression,EOS / ProgressionSnapshot,Other API entries,490,0x69c8f0,0x18069c8f0,0x69bcf0,EOS_ProgressionSnapshot_AddProgression,,docs/functions/eos-progressionsnapshot/001.md
+EOS_ProgressionSnapshot_BeginSnapshot,EOS / ProgressionSnapshot,Other API entries,491,0x69c880,0x18069c880,0x69bc80,EOS_ProgressionSnapshot_BeginSnapshot,,docs/functions/eos-progressionsnapshot/001.md
+EOS_ProgressionSnapshot_DeleteSnapshot,EOS / ProgressionSnapshot,Other API entries,492,0x69ca90,0x18069ca90,0x69be90,EOS_ProgressionSnapshot_DeleteSnapshot,,docs/functions/eos-progressionsnapshot/001.md
+EOS_ProgressionSnapshot_EndSnapshot,EOS / ProgressionSnapshot,Other API entries,493,0x69ca20,0x18069ca20,0x69be20,EOS_ProgressionSnapshot_EndSnapshot,,docs/functions/eos-progressionsnapshot/001.md
+EOS_ProgressionSnapshot_SubmitSnapshot,EOS / ProgressionSnapshot,Other API entries,494,0x69c960,0x18069c960,0x69bd60,EOS_ProgressionSnapshot_SubmitSnapshot,,docs/functions/eos-progressionsnapshot/001.md
+EOS_RTCAdmin_CopyUserTokenByIndex,EOS / RTCAdmin,Other API entries,495,0x69d4a0,0x18069d4a0,0x69c8a0,EOS_RTCAdmin_CopyUserTokenByIndex,,docs/functions/eos-rtcadmin/001.md
+EOS_RTCAdmin_CopyUserTokenByUserId,EOS / RTCAdmin,Other API entries,496,0x69d510,0x18069d510,0x69c910,EOS_RTCAdmin_CopyUserTokenByUserId,,docs/functions/eos-rtcadmin/001.md
+EOS_RTCAdmin_Kick,EOS / RTCAdmin,Other API entries,497,0x69d580,0x18069d580,0x69c980,EOS_RTCAdmin_Kick,,docs/functions/eos-rtcadmin/001.md
+EOS_RTCAdmin_QueryJoinRoomToken,EOS / RTCAdmin,Other API entries,498,0x69d3d0,0x18069d3d0,0x69c7d0,EOS_RTCAdmin_QueryJoinRoomToken,,docs/functions/eos-rtcadmin/001.md
+EOS_RTCAdmin_SetParticipantHardMute,EOS / RTCAdmin,Other API entries,499,0x69d640,0x18069d640,0x69ca40,EOS_RTCAdmin_SetParticipantHardMute,,docs/functions/eos-rtcadmin/001.md
+EOS_RTCAdmin_UserToken_Release,EOS / RTCAdmin,Other API entries,500,0x44e6d0,0x18044e6d0,0x44dad0,EOS_Sanctions_PlayerSanction_Release,,docs/functions/eos-sanctions/001.md
+EOS_RTCAudio_AddNotifyAudioBeforeRender,EOS / RTCAudio,Notifications,501,0x69e030,0x18069e030,0x69d430,EOS_RTCAudio_AddNotifyAudioBeforeRender,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_AddNotifyAudioBeforeSend,EOS / RTCAudio,Notifications,502,0x69df40,0x18069df40,0x69d340,EOS_RTCAudio_AddNotifyAudioBeforeSend,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_AddNotifyAudioDevicesChanged,EOS / RTCAudio,Notifications,503,0x69dc70,0x18069dc70,0x69d070,EOS_RTCAudio_AddNotifyAudioDevicesChanged,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_AddNotifyAudioInputState,EOS / RTCAudio,Notifications,504,0x69dd60,0x18069dd60,0x69d160,EOS_RTCAudio_AddNotifyAudioInputState,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_AddNotifyAudioOutputState,EOS / RTCAudio,Notifications,505,0x69de50,0x18069de50,0x69d250,EOS_RTCAudio_AddNotifyAudioOutputState,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_AddNotifyParticipantUpdated,EOS / RTCAudio,Notifications,506,0x69db80,0x18069db80,0x69cf80,EOS_RTCAudio_AddNotifyParticipantUpdated,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_CopyInputDeviceInformationByIndex,EOS / RTCAudio,Other API entries,507,0x69e3d0,0x18069e3d0,0x69d7d0,EOS_RTCAudio_CopyInputDeviceInformationByIndex,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_CopyOutputDeviceInformationByIndex,EOS / RTCAudio,Other API entries,508,0x69e570,0x18069e570,0x69d970,EOS_RTCAudio_CopyOutputDeviceInformationByIndex,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_GetAudioInputDeviceByIndex,EOS / RTCAudio,Other API entries,509,0x69e8b0,0x18069e8b0,0x69dcb0,EOS_RTCAudio_GetAudioInputDeviceByIndex,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_GetAudioInputDevicesCount,EOS / RTCAudio,Other API entries,510,0x69e840,0x18069e840,0x69dc40,EOS_RTCAudio_GetAudioInputDevicesCount,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_GetAudioOutputDeviceByIndex,EOS / RTCAudio,Other API entries,511,0x69e990,0x18069e990,0x69dd90,EOS_RTCAudio_GetAudioOutputDeviceByIndex,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_GetAudioOutputDevicesCount,EOS / RTCAudio,Other API entries,512,0x69e920,0x18069e920,0x69dd20,EOS_RTCAudio_GetAudioOutputDevicesCount,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_GetInputDevicesCount,EOS / RTCAudio,Other API entries,513,0x69e360,0x18069e360,0x69d760,EOS_RTCAudio_GetInputDevicesCount,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_GetOutputDevicesCount,EOS / RTCAudio,Other API entries,514,0x69e500,0x18069e500,0x69d900,EOS_RTCAudio_GetOutputDevicesCount,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_InputDeviceInformation_Release,EOS / RTCAudio,Other API entries,515,0x8c5920,0x1808c5920,0x8c4d20,EOS_RTCAudio_InputDeviceInformation_Release,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_OutputDeviceInformation_Release,EOS / RTCAudio,Other API entries,516,0x8c59c0,0x1808c59c0,0x8c4dc0,EOS_RTCAudio_OutputDeviceInformation_Release,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_QueryInputDevicesInformation,EOS / RTCAudio,Other API entries,517,0x69e2a0,0x18069e2a0,0x69d6a0,EOS_RTCAudio_QueryInputDevicesInformation,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_QueryOutputDevicesInformation,EOS / RTCAudio,Other API entries,518,0x69e440,0x18069e440,0x69d840,EOS_RTCAudio_QueryOutputDevicesInformation,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_RegisterPlatformAudioUser,EOS / RTCAudio,Other API entries,519,0x69e760,0x18069e760,0x69db60,EOS_RTCAudio_RegisterPlatformAudioUser,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_RegisterPlatformUser,EOS / RTCAudio,Other API entries,520,0x69e120,0x18069e120,0x69d520,EOS_RTCAudio_RegisterPlatformUser,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_RemoveNotifyAudioBeforeRender,EOS / RTCAudio,Notifications,521,0x69e0c0,0x18069e0c0,0x69d4c0,EOS_RTCAudio_RemoveNotifyAudioBeforeRender,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_RemoveNotifyAudioBeforeSend,EOS / RTCAudio,Notifications,522,0x69dfd0,0x18069dfd0,0x69d3d0,EOS_RTCAudio_RemoveNotifyAudioBeforeSend,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_RemoveNotifyAudioDevicesChanged,EOS / RTCAudio,Notifications,523,0x69dd00,0x18069dd00,0x69d100,EOS_RTCAudio_RemoveNotifyAudioDevicesChanged,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_RemoveNotifyAudioInputState,EOS / RTCAudio,Notifications,524,0x69ddf0,0x18069ddf0,0x69d1f0,EOS_RTCAudio_RemoveNotifyAudioInputState,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_RemoveNotifyAudioOutputState,EOS / RTCAudio,Notifications,525,0x69dee0,0x18069dee0,0x69d2e0,EOS_RTCAudio_RemoveNotifyAudioOutputState,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_RemoveNotifyParticipantUpdated,EOS / RTCAudio,Notifications,526,0x69dc10,0x18069dc10,0x69d010,EOS_RTCAudio_RemoveNotifyParticipantUpdated,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_SendAudio,EOS / RTCAudio,Other API entries,527,0x69d700,0x18069d700,0x69cb00,EOS_RTCAudio_SendAudio,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_SetAudioInputSettings,EOS / RTCAudio,Configuration and metadata,528,0x69ea00,0x18069ea00,0x69de00,EOS_RTCAudio_SetAudioInputSettings,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_SetAudioOutputSettings,EOS / RTCAudio,Configuration and metadata,529,0x69ea70,0x18069ea70,0x69de70,EOS_RTCAudio_SetAudioOutputSettings,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_SetInputDeviceSettings,EOS / RTCAudio,Configuration and metadata,530,0x69e5e0,0x18069e5e0,0x69d9e0,EOS_RTCAudio_SetInputDeviceSettings,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_SetOutputDeviceSettings,EOS / RTCAudio,Configuration and metadata,531,0x69e6a0,0x18069e6a0,0x69daa0,EOS_RTCAudio_SetOutputDeviceSettings,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_UnregisterPlatformAudioUser,EOS / RTCAudio,Other API entries,532,0x69e7d0,0x18069e7d0,0x69dbd0,EOS_RTCAudio_UnregisterPlatformAudioUser,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_UnregisterPlatformUser,EOS / RTCAudio,Other API entries,533,0x69e1e0,0x18069e1e0,0x69d5e0,EOS_RTCAudio_UnregisterPlatformUser,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_UpdateParticipantVolume,EOS / RTCAudio,Other API entries,534,0x69dab0,0x18069dab0,0x69ceb0,EOS_RTCAudio_UpdateParticipantVolume,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_UpdateReceiving,EOS / RTCAudio,Other API entries,535,0x69d840,0x18069d840,0x69cc40,EOS_RTCAudio_UpdateReceiving,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_UpdateReceivingVolume,EOS / RTCAudio,Other API entries,536,0x69d9e0,0x18069d9e0,0x69cde0,EOS_RTCAudio_UpdateReceivingVolume,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_UpdateSending,EOS / RTCAudio,Other API entries,537,0x69d770,0x18069d770,0x69cb70,EOS_RTCAudio_UpdateSending,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCAudio_UpdateSendingVolume,EOS / RTCAudio,Other API entries,538,0x69d910,0x18069d910,0x69cd10,EOS_RTCAudio_UpdateSendingVolume,,docs/functions/eos-rtcaudio/001.md
+EOS_RTCData_AddNotifyDataReceived,EOS / RTCData,Notifications,539,0x69eae0,0x18069eae0,0x69dee0,EOS_RTCData_AddNotifyDataReceived,,docs/functions/eos-rtcdata/001.md
+EOS_RTCData_AddNotifyParticipantUpdated,EOS / RTCData,Notifications,540,0x69ede0,0x18069ede0,0x69e1e0,EOS_RTCData_AddNotifyParticipantUpdated,,docs/functions/eos-rtcdata/001.md
+EOS_RTCData_RemoveNotifyDataReceived,EOS / RTCData,Notifications,541,0x69eb70,0x18069eb70,0x69df70,EOS_RTCData_RemoveNotifyDataReceived,,docs/functions/eos-rtcdata/001.md
+EOS_RTCData_RemoveNotifyParticipantUpdated,EOS / RTCData,Notifications,542,0x69ee70,0x18069ee70,0x69e270,EOS_RTCData_RemoveNotifyParticipantUpdated,,docs/functions/eos-rtcdata/001.md
+EOS_RTCData_SendData,EOS / RTCData,Other API entries,543,0x69ebd0,0x18069ebd0,0x69dfd0,EOS_RTCData_SendData,,docs/functions/eos-rtcdata/001.md
+EOS_RTCData_UpdateReceiving,EOS / RTCData,Other API entries,544,0x69ed10,0x18069ed10,0x69e110,EOS_RTCData_UpdateReceiving,,docs/functions/eos-rtcdata/001.md
+EOS_RTCData_UpdateSending,EOS / RTCData,Other API entries,545,0x69ec40,0x18069ec40,0x69e040,EOS_RTCData_UpdateSending,,docs/functions/eos-rtcdata/001.md
+EOS_RTC_AddNotifyDisconnected,EOS / RTC,Notifications,546,0x69cf30,0x18069cf30,0x69c330,EOS_RTC_AddNotifyDisconnected,,docs/functions/eos-rtc/001.md
+EOS_RTC_AddNotifyParticipantStatusChanged,EOS / RTC,Notifications,547,0x69d020,0x18069d020,0x69c420,EOS_RTC_AddNotifyParticipantStatusChanged,,docs/functions/eos-rtc/001.md
+EOS_RTC_AddNotifyRoomBeforeJoin,EOS / RTC,Notifications,548,0x69d110,0x18069d110,0x69c510,EOS_RTC_AddNotifyRoomBeforeJoin,,docs/functions/eos-rtc/001.md
+EOS_RTC_AddNotifyRoomStatisticsUpdated,EOS / RTC,Notifications,549,0x69d2e0,0x18069d2e0,0x69c6e0,EOS_RTC_AddNotifyRoomStatisticsUpdated,,docs/functions/eos-rtc/001.md
+EOS_RTC_BlockParticipant,EOS / RTC,Other API entries,550,0x69ce60,0x18069ce60,0x69c260,EOS_RTC_BlockParticipant,,docs/functions/eos-rtc/001.md
+EOS_RTC_GetAudioInterface,EOS / RTC,Other API entries,551,0x69cc10,0x18069cc10,0x69c010,EOS_RTC_GetAudioInterface,,docs/functions/eos-rtc/001.md
+EOS_RTC_GetDataInterface,EOS / RTC,Other API entries,552,0x69cc70,0x18069cc70,0x69c070,EOS_RTC_GetDataInterface,,docs/functions/eos-rtc/001.md
+EOS_RTC_JoinRoom,EOS / RTC,Other API entries,553,0x69ccd0,0x18069ccd0,0x69c0d0,EOS_RTC_JoinRoom,,docs/functions/eos-rtc/001.md
+EOS_RTC_LeaveRoom,EOS / RTC,Other API entries,554,0x69cda0,0x18069cda0,0x69c1a0,EOS_RTC_LeaveRoom,,docs/functions/eos-rtc/001.md
+EOS_RTC_RemoveNotifyDisconnected,EOS / RTC,Notifications,555,0x69cfc0,0x18069cfc0,0x69c3c0,EOS_RTC_RemoveNotifyDisconnected,,docs/functions/eos-rtc/001.md
+EOS_RTC_RemoveNotifyParticipantStatusChanged,EOS / RTC,Notifications,556,0x69d0b0,0x18069d0b0,0x69c4b0,EOS_RTC_RemoveNotifyParticipantStatusChanged,,docs/functions/eos-rtc/001.md
+EOS_RTC_RemoveNotifyRoomBeforeJoin,EOS / RTC,Notifications,557,0x69d1a0,0x18069d1a0,0x69c5a0,EOS_RTC_RemoveNotifyRoomBeforeJoin,,docs/functions/eos-rtc/001.md
+EOS_RTC_RemoveNotifyRoomStatisticsUpdated,EOS / RTC,Notifications,558,0x69d370,0x18069d370,0x69c770,EOS_RTC_RemoveNotifyRoomStatisticsUpdated,,docs/functions/eos-rtc/001.md
+EOS_RTC_SetRoomSetting,EOS / RTC,Configuration and metadata,559,0x69d270,0x18069d270,0x69c670,EOS_RTC_SetRoomSetting,,docs/functions/eos-rtc/001.md
+EOS_RTC_SetSetting,EOS / RTC,Configuration and metadata,560,0x69d200,0x18069d200,0x69c600,EOS_RTC_SetSetting,,docs/functions/eos-rtc/001.md
+EOS_Reports_SendPlayerBehaviorReport,EOS / Reports,Other API entries,561,0x69cb50,0x18069cb50,0x69bf50,EOS_Reports_SendPlayerBehaviorReport,,docs/functions/eos-reports/001.md
+EOS_Sanctions_CopyPlayerSanctionByIndex,EOS / Sanctions,Other API entries,562,0x69f000,0x18069f000,0x69e400,EOS_Sanctions_CopyPlayerSanctionByIndex,,docs/functions/eos-sanctions/001.md
+EOS_Sanctions_CreatePlayerSanctionAppeal,EOS / Sanctions,Other API entries,563,0x69f070,0x18069f070,0x69e470,EOS_Sanctions_CreatePlayerSanctionAppeal,,docs/functions/eos-sanctions/001.md
+EOS_Sanctions_GetPlayerSanctionCount,EOS / Sanctions,Other API entries,564,0x69ef90,0x18069ef90,0x69e390,EOS_Sanctions_GetPlayerSanctionCount,,docs/functions/eos-sanctions/001.md
+EOS_Sanctions_PlayerSanction_Release,EOS / Sanctions,Other API entries,565,0x44e6d0,0x18044e6d0,0x44dad0,EOS_Sanctions_PlayerSanction_Release,,docs/functions/eos-sanctions/001.md
+EOS_Sanctions_QueryActivePlayerSanctions,EOS / Sanctions,Other API entries,566,0x69eed0,0x18069eed0,0x69e2d0,EOS_Sanctions_QueryActivePlayerSanctions,,docs/functions/eos-sanctions/001.md
+EOS_SessionDetails_Attribute_Release,EOS / SessionDetails,Other API entries,567,0x7815b0,0x1807815b0,0x7809b0,EOS_SessionDetails_Attribute_Release,,docs/functions/eos-sessiondetails/001.md
+EOS_SessionDetails_CopyInfo,EOS / SessionDetails,Other API entries,568,0x6a0870,0x1806a0870,0x69fc70,EOS_SessionDetails_CopyInfo,,docs/functions/eos-sessiondetails/001.md
+EOS_SessionDetails_CopySessionAttributeByIndex,EOS / SessionDetails,Other API entries,569,0x6a0950,0x1806a0950,0x69fd50,EOS_SessionDetails_CopySessionAttributeByIndex,,docs/functions/eos-sessiondetails/001.md
+EOS_SessionDetails_CopySessionAttributeByKey,EOS / SessionDetails,Other API entries,570,0x6a09c0,0x1806a09c0,0x69fdc0,EOS_SessionDetails_CopySessionAttributeByKey,,docs/functions/eos-sessiondetails/001.md
+EOS_SessionDetails_GetSessionAttributeCount,EOS / SessionDetails,Other API entries,571,0x6a08e0,0x1806a08e0,0x69fce0,EOS_SessionDetails_GetSessionAttributeCount,,docs/functions/eos-sessiondetails/001.md
+EOS_SessionDetails_Info_Release,EOS / SessionDetails,Other API entries,572,0x9a0f80,0x1809a0f80,0x9a0380,EOS_SessionDetails_Info_Release,,docs/functions/eos-sessiondetails/001.md
+EOS_SessionDetails_Release,EOS / SessionDetails,Other API entries,573,0x73a330,0x18073a330,0x739730,EOS_SessionSearch_Release,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionModification_AddAttribute,EOS / SessionModification,Other API entries,574,0x6a0640,0x1806a0640,0x69fa40,EOS_SessionModification_AddAttribute,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionModification_Release,EOS / SessionModification,Other API entries,575,0x73a330,0x18073a330,0x739730,EOS_SessionSearch_Release,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionModification_RemoveAttribute,EOS / SessionModification,Other API entries,576,0x6a06b0,0x1806a06b0,0x69fab0,EOS_SessionModification_RemoveAttribute,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionModification_SetAllowedPlatformIds,EOS / SessionModification,Other API entries,577,0x6a05d0,0x1806a05d0,0x69f9d0,EOS_SessionModification_SetAllowedPlatformIds,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionModification_SetBucketId,EOS / SessionModification,Other API entries,578,0x6a0330,0x1806a0330,0x69f730,EOS_SessionModification_SetBucketId,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionModification_SetHostAddress,EOS / SessionModification,Other API entries,579,0x6a03a0,0x1806a03a0,0x69f7a0,EOS_SessionModification_SetHostAddress,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionModification_SetInvitesAllowed,EOS / SessionModification,Other API entries,580,0x6a0560,0x1806a0560,0x69f960,EOS_SessionModification_SetInvitesAllowed,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionModification_SetJoinInProgressAllowed,EOS / SessionModification,Other API entries,581,0x6a0480,0x1806a0480,0x69f880,EOS_SessionModification_SetJoinInProgressAllowed,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionModification_SetMaxPlayers,EOS / SessionModification,Other API entries,582,0x6a04f0,0x1806a04f0,0x69f8f0,EOS_SessionModification_SetMaxPlayers,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionModification_SetPermissionLevel,EOS / SessionModification,Other API entries,583,0x6a0410,0x1806a0410,0x69f810,EOS_SessionModification_SetPermissionLevel,,docs/functions/eos-sessionmodification/001.md
+EOS_SessionSearch_CopySearchResultByIndex,EOS / SessionSearch,Other API entries,584,0x6a0d90,0x1806a0d90,0x6a0190,EOS_SessionSearch_CopySearchResultByIndex,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionSearch_Find,EOS / SessionSearch,Other API entries,585,0x6a0c60,0x1806a0c60,0x6a0060,EOS_SessionSearch_Find,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionSearch_GetSearchResultCount,EOS / SessionSearch,Other API entries,586,0x6a0d20,0x1806a0d20,0x6a0120,EOS_SessionSearch_GetSearchResultCount,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionSearch_Release,EOS / SessionSearch,Other API entries,587,0x73a330,0x18073a330,0x739730,EOS_SessionSearch_Release,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionSearch_RemoveParameter,EOS / SessionSearch,Other API entries,588,0x6a0b80,0x1806a0b80,0x69ff80,EOS_SessionSearch_RemoveParameter,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionSearch_SetMaxResults,EOS / SessionSearch,Other API entries,589,0x6a0bf0,0x1806a0bf0,0x69fff0,EOS_SessionSearch_SetMaxResults,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionSearch_SetParameter,EOS / SessionSearch,Other API entries,590,0x6a0b10,0x1806a0b10,0x69ff10,EOS_SessionSearch_SetParameter,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionSearch_SetSessionId,EOS / SessionSearch,Other API entries,591,0x6a0a30,0x1806a0a30,0x69fe30,EOS_SessionSearch_SetSessionId,,docs/functions/eos-sessionsearch/001.md
+EOS_SessionSearch_SetTargetUserId,EOS / SessionSearch,Other API entries,592,0x6a0aa0,0x1806a0aa0,0x69fea0,EOS_SessionSearch_SetTargetUserId,,docs/functions/eos-sessionsearch/001.md
+EOS_Sessions_AddNotifyJoinSessionAccepted,EOS / Sessions,Notifications,593,0x69fe30,0x18069fe30,0x69f230,EOS_Sessions_AddNotifyJoinSessionAccepted,,docs/functions/eos-sessions/001.md
+EOS_Sessions_AddNotifyLeaveSessionRequested,EOS / Sessions,Notifications,594,0x6a0150,0x1806a0150,0x69f550,EOS_Sessions_AddNotifyLeaveSessionRequested,,docs/functions/eos-sessions/001.md
+EOS_Sessions_AddNotifySendSessionNativeInviteRequested,EOS / Sessions,Notifications,595,0x6a0240,0x1806a0240,0x69f640,EOS_Sessions_AddNotifySendSessionNativeInviteRequested,,docs/functions/eos-sessions/001.md
+EOS_Sessions_AddNotifySessionInviteAccepted,EOS / Sessions,Notifications,596,0x69fc50,0x18069fc50,0x69f050,EOS_Sessions_AddNotifySessionInviteAccepted,,docs/functions/eos-sessions/001.md
+EOS_Sessions_AddNotifySessionInviteReceived,EOS / Sessions,Notifications,597,0x69fb60,0x18069fb60,0x69ef60,EOS_Sessions_AddNotifySessionInviteReceived,,docs/functions/eos-sessions/001.md
+EOS_Sessions_AddNotifySessionInviteRejected,EOS / Sessions,Notifications,598,0x69fd40,0x18069fd40,0x69f140,EOS_Sessions_AddNotifySessionInviteRejected,,docs/functions/eos-sessions/001.md
+EOS_Sessions_CopyActiveSessionHandle,EOS / Sessions,Other API entries,599,0x69faf0,0x18069faf0,0x69eef0,EOS_Sessions_CopyActiveSessionHandle,,docs/functions/eos-sessions/001.md
+EOS_Sessions_CopySessionHandleByInviteId,EOS / Sessions,Other API entries,600,0x69ff20,0x18069ff20,0x69f320,EOS_Sessions_CopySessionHandleByInviteId,,docs/functions/eos-sessions/001.md
+EOS_Sessions_CopySessionHandleByUiEventId,EOS / Sessions,Other API entries,601,0x69ff90,0x18069ff90,0x69f390,EOS_Sessions_CopySessionHandleByUiEventId,,docs/functions/eos-sessions/001.md
+EOS_Sessions_CopySessionHandleForPresence,EOS / Sessions,Other API entries,602,0x6a0000,0x1806a0000,0x69f400,EOS_Sessions_CopySessionHandleForPresence,,docs/functions/eos-sessions/001.md
+EOS_Sessions_CreateSessionModification,EOS / Sessions,Other API entries,603,0x69f130,0x18069f130,0x69e530,EOS_Sessions_CreateSessionModification,,docs/functions/eos-sessions/001.md
+EOS_Sessions_CreateSessionSearch,EOS / Sessions,Other API entries,604,0x69fa80,0x18069fa80,0x69ee80,EOS_Sessions_CreateSessionSearch,,docs/functions/eos-sessions/001.md
+EOS_Sessions_DestroySession,EOS / Sessions,Other API entries,605,0x69f2d0,0x18069f2d0,0x69e6d0,EOS_Sessions_DestroySession,,docs/functions/eos-sessions/001.md
+EOS_Sessions_DumpSessionState,EOS / Sessions,Other API entries,606,0x6a00e0,0x1806a00e0,0x69f4e0,EOS_Sessions_DumpSessionState,,docs/functions/eos-sessions/001.md
+EOS_Sessions_EndSession,EOS / Sessions,Sessions and registration,607,0x69f510,0x18069f510,0x69e910,EOS_Sessions_EndSession,,docs/functions/eos-sessions/001.md
+EOS_Sessions_GetInviteCount,EOS / Sessions,Other API entries,608,0x69f9a0,0x18069f9a0,0x69eda0,EOS_Sessions_GetInviteCount,,docs/functions/eos-sessions/001.md
+EOS_Sessions_GetInviteIdByIndex,EOS / Sessions,Other API entries,609,0x69fa10,0x18069fa10,0x69ee10,EOS_Sessions_GetInviteIdByIndex,,docs/functions/eos-sessions/001.md
+EOS_Sessions_IsUserInSession,EOS / Sessions,Other API entries,610,0x6a0070,0x1806a0070,0x69f470,EOS_Sessions_IsUserInSession,,docs/functions/eos-sessions/001.md
+EOS_Sessions_JoinSession,EOS / Sessions,Other API entries,611,0x69f390,0x18069f390,0x69e790,EOS_Sessions_JoinSession,,docs/functions/eos-sessions/001.md
+EOS_Sessions_QueryInvites,EOS / Sessions,Other API entries,612,0x69f8e0,0x18069f8e0,0x69ece0,EOS_Sessions_QueryInvites,,docs/functions/eos-sessions/001.md
+EOS_Sessions_RegisterPlayers,EOS / Sessions,Other API entries,613,0x69f5d0,0x18069f5d0,0x69e9d0,EOS_Sessions_RegisterPlayers,,docs/functions/eos-sessions/001.md
+EOS_Sessions_RejectInvite,EOS / Sessions,Other API entries,614,0x69f820,0x18069f820,0x69ec20,EOS_Sessions_RejectInvite,,docs/functions/eos-sessions/001.md
+EOS_Sessions_RemoveNotifyJoinSessionAccepted,EOS / Sessions,Notifications,615,0x69fec0,0x18069fec0,0x69f2c0,EOS_Sessions_RemoveNotifyJoinSessionAccepted,,docs/functions/eos-sessions/001.md
+EOS_Sessions_RemoveNotifyLeaveSessionRequested,EOS / Sessions,Notifications,616,0x6a01e0,0x1806a01e0,0x69f5e0,EOS_Sessions_RemoveNotifyLeaveSessionRequested,,docs/functions/eos-sessions/001.md
+EOS_Sessions_RemoveNotifySendSessionNativeInviteRequested,EOS / Sessions,Notifications,617,0x6a02d0,0x1806a02d0,0x69f6d0,EOS_Sessions_RemoveNotifySendSessionNativeInviteRequested,,docs/functions/eos-sessions/001.md
+EOS_Sessions_RemoveNotifySessionInviteAccepted,EOS / Sessions,Notifications,618,0x69fce0,0x18069fce0,0x69f0e0,EOS_Sessions_RemoveNotifySessionInviteAccepted,,docs/functions/eos-sessions/001.md
+EOS_Sessions_RemoveNotifySessionInviteReceived,EOS / Sessions,Notifications,619,0x69fbf0,0x18069fbf0,0x69eff0,EOS_Sessions_RemoveNotifySessionInviteReceived,,docs/functions/eos-sessions/001.md
+EOS_Sessions_RemoveNotifySessionInviteRejected,EOS / Sessions,Notifications,620,0x69fdd0,0x18069fdd0,0x69f1d0,EOS_Sessions_RemoveNotifySessionInviteRejected,,docs/functions/eos-sessions/001.md
+EOS_Sessions_SendInvite,EOS / Sessions,Other API entries,621,0x69f760,0x18069f760,0x69eb60,EOS_Sessions_SendInvite,,docs/functions/eos-sessions/001.md
+EOS_Sessions_StartSession,EOS / Sessions,Other API entries,622,0x69f450,0x18069f450,0x69e850,EOS_Sessions_StartSession,,docs/functions/eos-sessions/001.md
+EOS_Sessions_UnregisterPlayers,EOS / Sessions,Other API entries,623,0x69f6a0,0x18069f6a0,0x69eaa0,EOS_Sessions_UnregisterPlayers,,docs/functions/eos-sessions/001.md
+EOS_Sessions_UpdateSession,EOS / Sessions,Other API entries,624,0x69f210,0x18069f210,0x69e610,EOS_Sessions_UpdateSession,,docs/functions/eos-sessions/001.md
+EOS_Sessions_UpdateSessionModification,EOS / Sessions,Other API entries,625,0x69f1a0,0x18069f1a0,0x69e5a0,EOS_Sessions_UpdateSessionModification,,docs/functions/eos-sessions/001.md
+EOS_Shutdown,EOS / Core,Other API entries,626,0x586660,0x180586660,0x585a60,EOS_Shutdown,,docs/functions/eos-core/001.md
+EOS_Stats_CopyStatByIndex,EOS / Stats,Other API entries,627,0x6a4a90,0x1806a4a90,0x6a3e90,EOS_Stats_CopyStatByIndex,,docs/functions/eos-stats/001.md
+EOS_Stats_CopyStatByName,EOS / Stats,Other API entries,628,0x6a4b00,0x1806a4b00,0x6a3f00,EOS_Stats_CopyStatByName,,docs/functions/eos-stats/001.md
+EOS_Stats_GetStatsCount,EOS / Stats,Other API entries,629,0x6a4a20,0x1806a4a20,0x6a3e20,EOS_Stats_GetStatsCount,,docs/functions/eos-stats/001.md
+EOS_Stats_IngestStat,EOS / Stats,Other API entries,630,0x6a48a0,0x1806a48a0,0x6a3ca0,EOS_Stats_IngestStat,,docs/functions/eos-stats/001.md
+EOS_Stats_QueryStats,EOS / Stats,Other API entries,631,0x6a4960,0x1806a4960,0x6a3d60,EOS_Stats_QueryStats,,docs/functions/eos-stats/001.md
+EOS_Stats_Stat_Release,EOS / Stats,Other API entries,632,0xa6a9a0,0x180a6a9a0,0xa69da0,EOS_Stats_Stat_Release,,docs/functions/eos-stats/001.md
+EOS_TitleStorageFileTransferRequest_CancelRequest,EOS / TitleStorageFileTransferRequest,Other API entries,633,0x6a5030,0x1806a5030,0x6a4430,EOS_TitleStorageFileTransferRequest_CancelRequest,,docs/functions/eos-titlestoragefiletransferrequest/001.md
+EOS_TitleStorageFileTransferRequest_GetFileRequestState,EOS / TitleStorageFileTransferRequest,Other API entries,634,0x6a4f60,0x1806a4f60,0x6a4360,EOS_TitleStorageFileTransferRequest_GetFileRequestState,,docs/functions/eos-titlestoragefiletransferrequest/001.md
+EOS_TitleStorageFileTransferRequest_GetFilename,EOS / TitleStorageFileTransferRequest,Other API entries,635,0x6a4fc0,0x1806a4fc0,0x6a43c0,EOS_TitleStorageFileTransferRequest_GetFilename,,docs/functions/eos-titlestoragefiletransferrequest/001.md
+EOS_TitleStorageFileTransferRequest_Release,EOS / TitleStorageFileTransferRequest,Other API entries,636,0xaf9cf0,0x180af9cf0,0xaf90f0,EOS_TitleStorageFileTransferRequest_Release,,docs/functions/eos-titlestoragefiletransferrequest/001.md
+EOS_TitleStorage_CopyFileMetadataAtIndex,EOS / TitleStorage,Other API entries,637,0x6a4dd0,0x1806a4dd0,0x6a41d0,EOS_TitleStorage_CopyFileMetadataAtIndex,,docs/functions/eos-titlestorage/001.md
+EOS_TitleStorage_CopyFileMetadataByFilename,EOS / TitleStorage,Other API entries,638,0x6a4cf0,0x1806a4cf0,0x6a40f0,EOS_TitleStorage_CopyFileMetadataByFilename,,docs/functions/eos-titlestorage/001.md
+EOS_TitleStorage_DeleteCache,EOS / TitleStorage,Other API entries,639,0x6a4ed0,0x1806a4ed0,0x6a42d0,EOS_TitleStorage_DeleteCache,,docs/functions/eos-titlestorage/001.md
+EOS_TitleStorage_FileMetadata_Release,EOS / TitleStorage,Other API entries,640,0x8647c0,0x1808647c0,0x863bc0,EOS_TitleStorage_FileMetadata_Release,,docs/functions/eos-titlestorage/001.md
+EOS_TitleStorage_GetFileMetadataCount,EOS / TitleStorage,Other API entries,641,0x6a4d60,0x1806a4d60,0x6a4160,EOS_TitleStorage_GetFileMetadataCount,,docs/functions/eos-titlestorage/001.md
+EOS_TitleStorage_QueryFile,EOS / TitleStorage,Other API entries,642,0x6a4b70,0x1806a4b70,0x6a3f70,EOS_TitleStorage_QueryFile,,docs/functions/eos-titlestorage/001.md
+EOS_TitleStorage_QueryFileList,EOS / TitleStorage,Other API entries,643,0x6a4c30,0x1806a4c30,0x6a4030,EOS_TitleStorage_QueryFileList,,docs/functions/eos-titlestorage/001.md
+EOS_TitleStorage_ReadFile,EOS / TitleStorage,Other API entries,644,0x6a4e40,0x1806a4e40,0x6a4240,EOS_TitleStorage_ReadFile,,docs/functions/eos-titlestorage/001.md
+EOS_UI_AcknowledgeEventId,EOS / UI,Other API entries,645,0x6a58c0,0x1806a58c0,0x6a4cc0,EOS_UI_AcknowledgeEventId,,docs/functions/eos-ui/001.md
+EOS_UI_AddNotifyDisplaySettingsUpdated,EOS / UI,Notifications,646,0x6a5480,0x1806a5480,0x6a4880,EOS_UI_AddNotifyDisplaySettingsUpdated,,docs/functions/eos-ui/001.md
+EOS_UI_AddNotifyMemoryMonitor,EOS / UI,Notifications,647,0x6a5c70,0x1806a5c70,0x6a5070,EOS_UI_AddNotifyMemoryMonitor,,docs/functions/eos-ui/001.md
+EOS_UI_AddNotifyOnScreenKeyboardRequested,EOS / UI,Notifications,648,0x6a5e90,0x1806a5e90,0x6a5290,EOS_UI_AddNotifyOnScreenKeyboardRequested,,docs/functions/eos-ui/001.md
+EOS_UI_ConfigureOnScreenKeyboard,EOS / UI,Configuration and metadata,649,0x6a5e20,0x1806a5e20,0x6a5220,EOS_UI_ConfigureOnScreenKeyboard,,docs/functions/eos-ui/001.md
+EOS_UI_GetFriendsExclusiveInput,EOS / UI,Other API entries,650,0x6a5410,0x1806a5410,0x6a4810,EOS_UI_GetFriendsExclusiveInput,,docs/functions/eos-ui/001.md
+EOS_UI_GetFriendsVisible,EOS / UI,Other API entries,651,0x6a53a0,0x1806a53a0,0x6a47a0,EOS_UI_GetFriendsVisible,,docs/functions/eos-ui/001.md
+EOS_UI_GetNotificationLocationPreference,EOS / UI,Other API entries,652,0x6a5860,0x1806a5860,0x6a4c60,EOS_UI_GetNotificationLocationPreference,,docs/functions/eos-ui/001.md
+EOS_UI_GetToggleFriendsButton,EOS / UI,Other API entries,653,0x6a5720,0x1806a5720,0x6a4b20,EOS_UI_GetToggleFriendsButton,,docs/functions/eos-ui/001.md
+EOS_UI_GetToggleFriendsKey,EOS / UI,Other API entries,654,0x6a55e0,0x1806a55e0,0x6a49e0,EOS_UI_GetToggleFriendsKey,,docs/functions/eos-ui/001.md
+EOS_UI_HideFriends,EOS / UI,Other API entries,655,0x6a52e0,0x1806a52e0,0x6a46e0,EOS_UI_HideFriends,,docs/functions/eos-ui/001.md
+EOS_UI_IsSocialOverlayPaused,EOS / UI,Other API entries,656,0x6a5c00,0x1806a5c00,0x6a5000,EOS_UI_IsSocialOverlayPaused,,docs/functions/eos-ui/001.md
+EOS_UI_IsValidButtonCombination,EOS / UI,Other API entries,657,0x6a5790,0x1806a5790,0x6a4b90,EOS_UI_IsValidButtonCombination,,docs/functions/eos-ui/001.md
+EOS_UI_IsValidKeyCombination,EOS / UI,Other API entries,658,0x6a5650,0x1806a5650,0x6a4a50,EOS_UI_IsValidKeyCombination,,docs/functions/eos-ui/001.md
+EOS_UI_PauseSocialOverlay,EOS / UI,Other API entries,659,0x6a5b90,0x1806a5b90,0x6a4f90,EOS_UI_PauseSocialOverlay,,docs/functions/eos-ui/001.md
+EOS_UI_PrePresent,EOS / UI,Other API entries,660,0x6a59a0,0x1806a59a0,0x6a4da0,EOS_UI_PrePresent,,docs/functions/eos-ui/001.md
+EOS_UI_RemoveNotifyDisplaySettingsUpdated,EOS / UI,Notifications,661,0x6a5510,0x1806a5510,0x6a4910,EOS_UI_RemoveNotifyDisplaySettingsUpdated,,docs/functions/eos-ui/001.md
+EOS_UI_RemoveNotifyMemoryMonitor,EOS / UI,Notifications,662,0x6a5d00,0x1806a5d00,0x6a5100,EOS_UI_RemoveNotifyMemoryMonitor,,docs/functions/eos-ui/001.md
+EOS_UI_RemoveNotifyOnScreenKeyboardRequested,EOS / UI,Notifications,663,0x6a5f20,0x1806a5f20,0x6a5320,EOS_UI_RemoveNotifyOnScreenKeyboardRequested,,docs/functions/eos-ui/001.md
+EOS_UI_ReportInputState,EOS / UI,Other API entries,664,0x6a5930,0x1806a5930,0x6a4d30,EOS_UI_ReportInputState,,docs/functions/eos-ui/001.md
+EOS_UI_SetDisplayPreference,EOS / UI,Other API entries,665,0x6a57f0,0x1806a57f0,0x6a4bf0,EOS_UI_SetDisplayPreference,,docs/functions/eos-ui/001.md
+EOS_UI_SetToggleFriendsButton,EOS / UI,Other API entries,666,0x6a56b0,0x1806a56b0,0x6a4ab0,EOS_UI_SetToggleFriendsButton,,docs/functions/eos-ui/001.md
+EOS_UI_SetToggleFriendsKey,EOS / UI,Other API entries,667,0x6a5570,0x1806a5570,0x6a4970,EOS_UI_SetToggleFriendsKey,,docs/functions/eos-ui/001.md
+EOS_UI_ShowBlockPlayer,EOS / UI,Other API entries,668,0x6a5a10,0x1806a5a10,0x6a4e10,EOS_UI_ShowBlockPlayer,,docs/functions/eos-ui/001.md
+EOS_UI_ShowFriends,EOS / UI,Other API entries,669,0x6a5220,0x1806a5220,0x6a4620,EOS_UI_ShowFriends,,docs/functions/eos-ui/001.md
+EOS_UI_ShowNativeProfile,EOS / UI,Other API entries,670,0x6a5d60,0x1806a5d60,0x6a5160,EOS_UI_ShowNativeProfile,,docs/functions/eos-ui/001.md
+EOS_UI_ShowReportPlayer,EOS / UI,Other API entries,671,0x6a5ad0,0x1806a5ad0,0x6a4ed0,EOS_UI_ShowReportPlayer,,docs/functions/eos-ui/001.md
+EOS_UserInfo_BestDisplayName_Release,EOS / UserInfo,Other API entries,672,0xb0bc80,0x180b0bc80,0xb0b080,EOS_UserInfo_BestDisplayName_Release,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_CopyBestDisplayName,EOS / UserInfo,Other API entries,673,0x6a6410,0x1806a6410,0x6a5810,EOS_UserInfo_CopyBestDisplayName,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_CopyBestDisplayNameWithPlatform,EOS / UserInfo,Other API entries,674,0x6a6480,0x1806a6480,0x6a5880,EOS_UserInfo_CopyBestDisplayNameWithPlatform,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_CopyExternalUserInfoByAccountId,EOS / UserInfo,Other API entries,675,0x6a63a0,0x1806a63a0,0x6a57a0,EOS_UserInfo_CopyExternalUserInfoByAccountId,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_CopyExternalUserInfoByAccountType,EOS / UserInfo,Other API entries,676,0x6a6330,0x1806a6330,0x6a5730,EOS_UserInfo_CopyExternalUserInfoByAccountType,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_CopyExternalUserInfoByIndex,EOS / UserInfo,Other API entries,677,0x6a62c0,0x1806a62c0,0x6a56c0,EOS_UserInfo_CopyExternalUserInfoByIndex,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_CopyUserInfo,EOS / UserInfo,Other API entries,678,0x6a61e0,0x1806a61e0,0x6a55e0,EOS_UserInfo_CopyUserInfo,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_ExternalUserInfo_Release,EOS / UserInfo,Other API entries,679,0xb0bbf0,0x180b0bbf0,0xb0aff0,EOS_UserInfo_ExternalUserInfo_Release,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_GetExternalUserInfoCount,EOS / UserInfo,Other API entries,680,0x6a6250,0x1806a6250,0x6a5650,EOS_UserInfo_GetExternalUserInfoCount,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_GetLocalPlatformType,EOS / UserInfo,Other API entries,681,0x6a64f0,0x1806a64f0,0x6a58f0,EOS_UserInfo_GetLocalPlatformType,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_QueryUserInfo,EOS / UserInfo,Other API entries,682,0x6a5f80,0x1806a5f80,0x6a5380,EOS_UserInfo_QueryUserInfo,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_QueryUserInfoByDisplayName,EOS / UserInfo,Other API entries,683,0x6a6040,0x1806a6040,0x6a5440,EOS_UserInfo_QueryUserInfoByDisplayName,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_QueryUserInfoByExternalAccount,EOS / UserInfo,Other API entries,684,0x6a6110,0x1806a6110,0x6a5510,EOS_UserInfo_QueryUserInfoByExternalAccount,,docs/functions/eos-userinfo/001.md
+EOS_UserInfo_Release,EOS / UserInfo,Other API entries,685,0xb0bb30,0x180b0bb30,0xb0af30,EOS_UserInfo_Release,,docs/functions/eos-userinfo/001.md
