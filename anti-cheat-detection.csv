@@ -1,0 +1,18 @@
+category,component,side,evidence_type,evidence_file_offset,evidence_text,detection_logic_status,runtime_status
+Debugger condition,EAC launcher,client,error_key,0xfabc2,launcher_error.error_debugger,not_recovered,not_verified
+Kernel debugging,EAC launcher,client,error_key,0xfae66,launcher_error.error_kernel_debug,not_recovered,not_verified
+Patched bootloader,EAC launcher,client,error_key,0xfabe0,launcher_error.error_patched_boot_loader,not_recovered,not_verified
+Modified kernel,EAC launcher,client,error_key,0xfb192,launcher_error.error_kernel_modified,not_recovered,not_verified
+Driver Signature Enforcement condition,EAC launcher,client,error_key,0xfaf8a,launcher_error.error_kernel_dse,not_recovered,not_verified
+Unsigned driver,EAC launcher,client,error_key,0xfab50,launcher_error.error_unsigned_driver,not_recovered,not_verified
+Forbidden driver,EAC launcher,client,error_key,0xfaad1,launcher_error.error_forbidden_driver,not_recovered,not_verified
+Blacklisted driver,EAC launcher,client,error_key,0xfaaf7,launcher_error.error_unrecognized_blacklisted_driver,not_recovered,not_verified
+Forbidden tool,EAC launcher,client,error_key,0xfad7d,launcher_error.error_forbidden_tool,not_recovered,not_verified
+Driver Verifier enabled,EAC launcher,client,error_key,0xfb141,launcher_error.error_driver_verifier_enabled,not_recovered,not_verified
+DTrace enabled,EAC launcher,client,error_key,0xfb16e,launcher_error.error_dtrace_enabled,not_recovered,not_verified
+Game security violation,EAC launcher,client,error_key,0xfac34,launcher_error.error_game_security_violation,not_recovered,not_verified
+Client integrity violation reporting,EOS SDK anti-cheat,client,log_format,0x103c5a0,"[AntiCheatClient] [PollStatusInternal] Client Violation with Type: %i Message: %s, len: %i",not_recovered,not_verified
+Client integrity violation received by server,EOS SDK anti-cheat,server,log_format,0x1045bb0,[AntiCheatServer] [ReceiveMessageFromClient] Client Integrity Violation. Client: %p,not_recovered,not_verified
+Corrupted anti-cheat message discarded,EOS SDK anti-cheat,server,log_format,0x1045690,[AntiCheatServer] [ReceiveMessageFromClient] Corrupted data received and discarded. Client: %p,not_recovered,not_verified
+Corrupted anti-cheat message,EOS SDK anti-cheat,server,log_format,0x1045820,[AntiCheatServer] [ReceiveMessageFromClient] Corrupted data received. Client: %p,not_recovered,not_verified
+Internal anti-cheat message corruption,EOS SDK anti-cheat,server,log_format,0x1045900,[AntiCheatServer] [ReceiveMessageFromClient] Internal data corruption. Client: %p,not_recovered,not_verified
