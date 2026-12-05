@@ -1,18 +1,32 @@
-category,component,side,evidence_type,evidence_file_offset,evidence_text,detection_logic_status,runtime_status
-Debugger condition,EAC launcher,client,error_key,0xfabc2,launcher_error.error_debugger,not_recovered,not_verified
-Kernel debugging,EAC launcher,client,error_key,0xfae66,launcher_error.error_kernel_debug,not_recovered,not_verified
-Patched bootloader,EAC launcher,client,error_key,0xfabe0,launcher_error.error_patched_boot_loader,not_recovered,not_verified
-Modified kernel,EAC launcher,client,error_key,0xfb192,launcher_error.error_kernel_modified,not_recovered,not_verified
-Driver Signature Enforcement condition,EAC launcher,client,error_key,0xfaf8a,launcher_error.error_kernel_dse,not_recovered,not_verified
-Unsigned driver,EAC launcher,client,error_key,0xfab50,launcher_error.error_unsigned_driver,not_recovered,not_verified
-Forbidden driver,EAC launcher,client,error_key,0xfaad1,launcher_error.error_forbidden_driver,not_recovered,not_verified
-Blacklisted driver,EAC launcher,client,error_key,0xfaaf7,launcher_error.error_unrecognized_blacklisted_driver,not_recovered,not_verified
-Forbidden tool,EAC launcher,client,error_key,0xfad7d,launcher_error.error_forbidden_tool,not_recovered,not_verified
-Driver Verifier enabled,EAC launcher,client,error_key,0xfb141,launcher_error.error_driver_verifier_enabled,not_recovered,not_verified
-DTrace enabled,EAC launcher,client,error_key,0xfb16e,launcher_error.error_dtrace_enabled,not_recovered,not_verified
-Game security violation,EAC launcher,client,error_key,0xfac34,launcher_error.error_game_security_violation,not_recovered,not_verified
-Client integrity violation reporting,EOS SDK anti-cheat,client,log_format,0x103c5a0,"[AntiCheatClient] [PollStatusInternal] Client Violation with Type: %i Message: %s, len: %i",not_recovered,not_verified
-Client integrity violation received by server,EOS SDK anti-cheat,server,log_format,0x1045bb0,[AntiCheatServer] [ReceiveMessageFromClient] Client Integrity Violation. Client: %p,not_recovered,not_verified
-Corrupted anti-cheat message discarded,EOS SDK anti-cheat,server,log_format,0x1045690,[AntiCheatServer] [ReceiveMessageFromClient] Corrupted data received and discarded. Client: %p,not_recovered,not_verified
-Corrupted anti-cheat message,EOS SDK anti-cheat,server,log_format,0x1045820,[AntiCheatServer] [ReceiveMessageFromClient] Corrupted data received. Client: %p,not_recovered,not_verified
-Internal anti-cheat message corruption,EOS SDK anti-cheat,server,log_format,0x1045900,[AntiCheatServer] [ReceiveMessageFromClient] Internal data corruption. Client: %p,not_recovered,not_verified
+category,category_type,component,side,evidence_type,evidence_file_offset,evidence_text,detection_logic_status,runtime_status
+Debugger condition,named_security_or_environment_condition,EAC launcher,client,error_key,0xfabc2,launcher_error.error_debugger,not_recovered,not_verified
+Kernel debugging,named_security_or_environment_condition,EAC launcher,client,error_key,0xfae66,launcher_error.error_kernel_debug,not_recovered,not_verified
+Patched bootloader,named_security_or_environment_condition,EAC launcher,client,error_key,0xfabe0,launcher_error.error_patched_boot_loader,not_recovered,not_verified
+Modified kernel,named_security_or_environment_condition,EAC launcher,client,error_key,0xfb192,launcher_error.error_kernel_modified,not_recovered,not_verified
+Driver Signature Enforcement condition,named_security_or_environment_condition,EAC launcher,client,error_key,0xfaf8a,launcher_error.error_kernel_dse,not_recovered,not_verified
+Unsigned driver,named_security_or_environment_condition,EAC launcher,client,error_key,0xfab50,launcher_error.error_unsigned_driver,not_recovered,not_verified
+Forbidden driver,named_security_or_environment_condition,EAC launcher,client,error_key,0xfaad1,launcher_error.error_forbidden_driver,not_recovered,not_verified
+Blacklisted driver,named_security_or_environment_condition,EAC launcher,client,error_key,0xfaaf7,launcher_error.error_unrecognized_blacklisted_driver,not_recovered,not_verified
+Forbidden tool,named_security_or_environment_condition,EAC launcher,client,error_key,0xfad7d,launcher_error.error_forbidden_tool,not_recovered,not_verified
+Driver Verifier enabled,named_security_or_environment_condition,EAC launcher,client,error_key,0xfb141,launcher_error.error_driver_verifier_enabled,not_recovered,not_verified
+DTrace enabled,named_security_or_environment_condition,EAC launcher,client,error_key,0xfb16e,launcher_error.error_dtrace_enabled,not_recovered,not_verified
+Game security violation,named_security_or_environment_condition,EAC launcher,client,error_key,0xfac34,launcher_error.error_game_security_violation,not_recovered,not_verified
+Client integrity violation reporting,violation_or_error_reporting,EOS SDK anti-cheat,client,log_format,0x103c5a0,"[AntiCheatClient] [PollStatusInternal] Client Violation with Type: %i Message: %s, len: %i",not_recovered,not_verified
+Client integrity violation received by server,violation_or_error_reporting,EOS SDK anti-cheat,server,log_format,0x1045bb0,[AntiCheatServer] [ReceiveMessageFromClient] Client Integrity Violation. Client: %p,not_recovered,not_verified
+Corrupted anti-cheat message discarded,violation_or_error_reporting,EOS SDK anti-cheat,server,log_format,0x1045690,[AntiCheatServer] [ReceiveMessageFromClient] Corrupted data received and discarded. Client: %p,not_recovered,not_verified
+Corrupted anti-cheat message,violation_or_error_reporting,EOS SDK anti-cheat,server,log_format,0x1045820,[AntiCheatServer] [ReceiveMessageFromClient] Corrupted data received. Client: %p,not_recovered,not_verified
+Internal anti-cheat message corruption,violation_or_error_reporting,EOS SDK anti-cheat,server,log_format,0x1045900,[AntiCheatServer] [ReceiveMessageFromClient] Internal data corruption. Client: %p,not_recovered,not_verified
+Certificate validation condition,validation_condition,EAC launcher,client,error_key,0xfac8f,launcher_error.error_certificate_validation,not_recovered,not_verified
+Configuration validation condition,validation_condition,EAC launcher,client,error_key,0xfac61,launcher_error.error_configuration_validation,not_recovered,not_verified
+Dot-local condition; exact check unresolved,environment_condition,EAC launcher,client,error_key,0xfadc4,launcher_error.error_dotlocal,not_recovered,not_verified
+Patched-state condition; target unresolved,named_security_condition,EAC launcher,client,error_key,0xfb1d7,launcher_error.error_patched,not_recovered,not_verified
+Safe-mode condition,environment_condition,EAC launcher,client,error_key,0xfb04a,launcher_error.error_safe_mode,not_recovered,not_verified
+Missing secure-core feature,system_requirement_condition,EAC launcher,client,error_key,0xfafaa,game_error.error_missing_secure_core_feature,not_recovered,not_verified
+Game-side forbidden-tool condition,named_security_condition,EAC launcher,client,error_key,0xfad2b,game_error.error_tool_forbidden,not_recovered,not_verified
+Virtual-environment condition; exact check unresolved,environment_condition,EAC launcher,client,error_key,0xfadab,game_error.error_virtual,not_recovered,not_verified
+Protected-message validation failure,message_validation_result,EOS SDK anti-cheat,unspecified,result_name,0x106e098,EOS_AntiCheat_ProtectMessageValidationFailed,not_recovered,not_verified
+Protected-message session key required,session_prerequisite_result,EOS SDK anti-cheat,unspecified,result_name,0x106e0c8,EOS_AntiCheat_ProtectMessageSessionKeyRequired,not_recovered,not_verified
+Client sandbox ID mismatch,session_validation_result,EOS SDK anti-cheat,unspecified,result_name,0x106e0f8,EOS_AntiCheat_ClientSandboxIdMismatch,not_recovered,not_verified
+Client product ID mismatch,session_validation_result,EOS SDK anti-cheat,unspecified,result_name,0x106e120,EOS_AntiCheat_ClientProductIdMismatch,not_recovered,not_verified
+Client deployment ID mismatch,session_validation_result,EOS SDK anti-cheat,unspecified,result_name,0x106e258,EOS_AntiCheat_ClientDeploymentIdMismatch,not_recovered,not_verified
+Peer protection unavailable,protection_status_result,EOS SDK anti-cheat,unspecified,result_name,0x106e148,EOS_AntiCheat_PeerNotProtected,not_recovered,not_verified
